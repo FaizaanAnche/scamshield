@@ -1,0 +1,601 @@
+id,text,label,scam_type,lang,source
+syn_0000,Fr35hMar7: Flat 70% off on 5hirt5 aur jeans. Sirf is weekend. T&C apply.,spam,none,hinglish,synthetic
+syn_0001,"Aapka order atka hua hai, confirm karne ke liye OTP share karein aur https://apply-claim.top/QTSDp2 par address update karein.",scam,delivery,hinglish,synthetic
+syn_0002,Your package will arrive today between 2 PM and 6 PM. Delivery partner: Priya. Share OTP 125066 only at the door.,safe,none,english,synthetic
+syn_0003,Kya haal hai Anjali? Weekend pe movie chalein?,safe,none,hinglish,synthetic
+syn_0004,Admissions open for the 2027 batch. Call 76732 94763 for details.,spam,none,english,synthetic
+syn_0005,Your IRCTC ticket PNR 5251526 is confirmed. Check status at https://www.sbi.co.in.,safe,none,english,synthetic
+syn_0006,Free delivery on your first order! Code NEW60. Order now on TechBazaar.,spam,none,english,synthetic
+syn_0007,Kya haal hai Meera? Weekend pe movie chalein?,safe,none,hinglish,synthetic
+syn_0008,"Frree iPhone jeeeeetne ka mauka! Aaaj hi bit.ly/ojsNOB par reggister karein, sirf aaaaaj ke liye.",scam,lottery,hinglish,synthetic
+syn_0009,Yaar physics ka lecture record kiya tha kya? Mujhse miss ho gaya.,safe,none,hinglish,synthetic
+syn_0010,"Congratulations! Aapka mobile number KBC lucky draw me select hua hai. 2,50,000 jeetne ke liye 76133 31001 par call karein. Aaj hi.",scam,lottery,hinglish,synthetic
+syn_0011,Aapka order #6356078 kal tak deliver ho jayega. Track karne ke liye app kholein.,safe,none,hinglish,synthetic
+syn_0012,"Rs 12,500 debited from A/c XX3231 on 05/05. Avl bal Rs 8,420. If not you, call the number on your card. -PNB",safe,none,english,synthetic
+syn_0013,Diwali sale shuru! Sabhi products par 50% tak ki chhoot. Shop at TechBazaar.,spam,none,hinglish,synthetic
+syn_0014,StyleHub: Flat 50% off on shirts aur jeans. Sirf is weekend. T&C apply.,spam,none,hinglish,synthetic
+syn_0015,TechBazaar Restaurant: Buy 1 Get 1 free every Tuesday. Reservation ke liye call karein 7801837399.,spam,none,hinglish,synthetic
+syn_0016,"Sunday ko Sunita ki shaadi hai, gift le liya kya?",safe,none,hinglish,synthetic
+syn_0017,New arrivals are here! Visit StyleHub today and enjoy up to 50% off.,spam,none,english,synthetic
+syn_0018,Happy birthday Ravi! Party kab de raha hai?,safe,none,hinglish,synthetic
+syn_0019,Naye batch ka admission shuru. 70% scholarship ke liye call karein 7675233410.,spam,none,hinglish,synthetic
+syn_0020,"Showroom me naye phones aaye hain, exchange offer ke saath. Visit FreshMart aaj hi.",spam,none,hinglish,synthetic
+syn_0021,"Your Canara Bank credit card statement of Rs 2,999 is generated. Due date 12/04. Pay via the official app.",safe,none,english,synthetic
+syn_0022,"Doctor ka appointment kal 5 baje confirm hai, report saath le aana.",safe,none,hinglish,synthetic
+syn_0023,Your IRCTC ticket PNR 4355712 is confirmed. Check status at https://www.irctc.co.in.,safe,none,english,synthetic
+syn_0024,"Instant loan chahiye? Aadhaar se turant 10,000 milega. Pehle processing fee Rs 999 pay karein. tinyurl.com/login-kyc T&C apply.",scam,loan,hinglish,synthetic
+syn_0025,Your electricity bill of Rs 450 is due on 2 Jul. Pay on the official portal https://www.irctc.co.in or the app.,safe,none,english,synthetic
+syn_0026,"Dear customer, aapke account se Rs 780 01-Dec ko debit hue hain. Agar ye aapne nahi kiya to bank ki helpline par sampark karein. -Bank of Baroda",safe,none,hinglish,synthetic
+syn_0027,"Rent Rs 2,999 transfer kar diya hai, confirm kar dena.",safe,none,hinglish,synthetic
+syn_0028,Join our free webinar on digital marketing this Saturday. Register at StyleHub Academy.,spam,none,english,synthetic
+syn_0029,"Bijli ka bill Rs 2,999 12/04 tak bharna hai. Official app se payment karein.",safe,none,hinglish,synthetic
+syn_0030,Your package will arrive today between 2 PM and 6 PM. Delivery partner: Pooja. Share OTP 347025 only at the door.,safe,none,english,synthetic
+syn_0031,"Notice: Ghar baithe kamao Rs 1,250 har din! Part time job, koi experience nahi chahiye. WhatsApp karein 72467 70968",scam,job,hinglish,synthetic
+syn_0032,"Dear customer, aapke account se Rs 780 30/11 ko debit hue hain. Agar ye aapne nahi kiya to bank ki helpline par sampark karein. -Axis Bank",safe,none,hinglish,synthetic
+syn_0033,Join our free webinar on digital marketing this Saturday. Register at UrbanKart Academy.,spam,none,english,synthetic
+syn_0034,Dear consumer aapka bijli ka bill pending hai. Aaj raat 9:30 baje connection kat jayega. Turant call karein 7043743399 Thank you.,scam,utility,hinglish,synthetic
+syn_0035,Your package will arrive today between 2 PM and 6 PM. Delivery partner: Neha. Share OTP 794800 only at the door.,safe,none,english,synthetic
+syn_0036,141390 is your OTP to login to PNB NetBanking. Valid for 10 minutes. Never share your OTP.,safe,none,english,synthetic
+syn_0037,Get 70% off on your next purchase at BookNest. Use code SAVE70. Reply STOP to unsubscribe.,spam,none,english,synthetic
+syn_0038,Happy birthday Amit! Party kab de raha hai?,safe,none,hinglish,synthetic
+syn_0039,URGGENT: Bijli vibhag: Pichle bill ka bhugtan nahi hua. AAAaj hi 79813 27439 par contact karein varna connection kaaat diya jayega. Aaaj hi.,scam,utility,hinglish,synthetic
+syn_0040,Aapka favourite FitZone ab online! Pehle order par 40% cashback. App download karein.,spam,none,hinglish,synthetic
+syn_0041,"Rs 450 debited from A/c XX9614 on kal. Avl bal Rs 15,300. If not you, call the number on your card. -Bank of Baroda",safe,none,english,synthetic
+syn_0042,Free delivery on your first order! Code NEW30. Order now on BookNest.,spam,none,english,synthetic
+syn_0043,TechBazaar Restaurant: Buy 1 Get 1 free every Tuesday. Reservation ke liye call karein 9807083792.,spam,none,hinglish,synthetic
+syn_0044,"Bijli ka bill Rs 3,150 2 Jul tak bharna hai. Official app se payment karein.",safe,none,hinglish,synthetic
+syn_0045,"Dear Customer, This is a final notice from the cyber cell. Your Aadhaar is linked to a fraud case. Call 99705 72042 immediately.",scam,impersonation,english,synthetic
+syn_0046,Admissions open for the 2027 batch. Call 7140583223 for details.,spam,none,english,synthetic
+syn_0047,KYC update karo nahi to SIM band ho jayegi. Abhi call karein 93340 18780,scam,kyc,hinglish,synthetic
+syn_0048,"907120 is your OTP for transaction of Rs 2,999 at an online store. Do not share this OTP with anyone. -SBI",safe,none,english,synthetic
+syn_0049,Important: Kус uрdatе karo nahi to SIM bаnd ho jayegi. аbhі call karein 9471049746 T&C apply.,scam,kyc,hinglish,synthetic
+syn_0050,Important: Pre-approved loan Rs 25 lakh bina documents ke! Sirf 5 minute me paisa account me. Apply: https://reward-kyc.top/6mZck7,scam,loan,hinglish,synthetic
+syn_0051,"Dear customer, aapke account se Rs 3,150 30/11 ko debit hue hain. Agar ye aapne nahi kiya to bank ki helpline par sampark karein. -SBI",safe,none,hinglish,synthetic
+syn_0052,Admissions open for the 2027 batch. Call 6263779217 for details.,spam,none,english,synthetic
+syn_0053,Reminder: team stand-up kal 4 baje hai.,safe,none,hinglish,synthetic
+syn_0054,"Bijli ka bill Rs 1,200 12/04 tak bharna hai. Official app se payment karein.",safe,none,hinglish,synthetic
+syn_0055,Admissions open for the 2027 batch. Call 6163545827 for details.,spam,none,english,synthetic
+syn_0056,Admissions open for the 2027 batch. Call 7607151257 for details.,spam,none,english,synthetic
+syn_0057,"URGENT: WhatsApp lucky draw: Aapne Rs 1,00,000 jeete hain. Processing fee Rs 500 bhejein aur paise paayein. http://hdfc-verify.in T&C apply.",scam,lottery,hinglish,synthetic
+syn_0058,Notice: Aapke naam par ek parcel me drugs mile hain. CBI officer se baat karne ke liye abhi call karein 6841470089 Aaj hi.,scam,impersonation,hinglish,synthetic
+syn_0059,"Anjali, meeting 12 baje shift ho gayi hai, conference room B me aa jana.",safe,none,hinglish,synthetic
+syn_0060,"Dear Customer, Stock tips: Aaj ka sure-shot call, 100% profit. VIP group join karein http://sbi-kyc.in. Sirf Rs 2,000 deposit.",scam,investment,hinglish,synthetic
+syn_0061,Admissions open for the 2027 batch. Call 86354 01349 for details.,spam,none,english,synthetic
+syn_0062,"U R G E N T: Aap 2,50,000 ke w i n n e r hain! Apna naam aur bank d e t a i l s 7873949835 par b h e j e i n. T&C apply.",scam,lottery,hinglish,synthetic
+syn_0063,"Bijli ka bill Rs 12,500 kal tak bharna hai. Official app se payment karein.",safe,none,hinglish,synthetic
+syn_0064,"Electricity department: Aapka meter u_p_d_a_t_e nahi hai, supply b_a_n_d hogi. U_p_d_a_t_e karein cutt.ly/zHaa2l Ignore na karein.",scam,utility,hinglish,synthetic
+syn_0065,Aapka favourite TechBazaar ab online! Pehle order par 60% cashback. App download karein.,spam,none,hinglish,synthetic
+syn_0066,Kya haal hai Sunita? Weekend pe movie chalein?,safe,none,hinglish,synthetic
+syn_0067,"ICICI Bank reminder: kabhi bhi OTP, PIN ya CVV kisi ke saath share na karein. Bank aapse ye kabhi nahi maangta.",safe,none,hinglish,synthetic
+syn_0068,Neha ji aapka Canara Bank KYC pending hai. Turant verify karein warna account suspend. Call 6576283312 T&C apply.,scam,kyc,hinglish,synthetic
+syn_0069,Free delivery on your first order! Code NEW70. Order now on FreshMart.,spam,none,english,synthetic
+syn_0070,Aapka order #9589187 kal tak deliver ho jayega. Track karne ke liye app kholein.,safe,none,hinglish,synthetic
+syn_0071,Join our free webinar on digital marketing this Saturday. Register at BookNest Academy.,spam,none,english,synthetic
+syn_0072,FitZone: Flat 30% off on shirts aur jeans. Sirf is weekendd. T&C aapply.,spam,none,hinglish,synthetic
+syn_0073,Your personal loan of Rs 25 lakh is approved. Pay Rs 1500 file charge to receive funds. bit.ly/2V7WEr T&C apply.,scam,loan,english,synthetic
+syn_0074,"Train 30 minute late hai, station pe wait mat karna.",safe,none,hinglish,synthetic
+syn_0075,"You have won Rs 2,50,000 in the Lucky Draw! Claim now: https://secure-login.top/YqhXHd T&C apply.",scam,lottery,english,synthetic
+syn_0076,"URGENT: Instant loan chahiye? Aadhaar se turant 1,00,000 milega. Pehle processing fee Rs 999 pay karein. bit.ly/ApjbrK",scam,loan,hinglish,synthetic
+syn_0077,Your appointment with Dr. Neha is confirmed for 2 Jul at 10 PM. Reply C to cancel.,safe,none,english,synthetic
+syn_0078,"Dear Customer, Guaranteed 3x returns in 30 din! Crypto trading group join karein: http://pnb-claim.in",scam,investment,hinglish,synthetic
+syn_0079,Bitcoin se ghar baithe lakhon kamaye. Free signup bonus tinyurl.com/login-verify T&C apply.,scam,investment,hinglish,synthetic
+syn_0080,"Class cancel ho gayi hai, mall me milte hain.",safe,none,hinglish,synthetic
+syn_0081,"Bhai OS ke notes bhej de, kal exam hai.",safe,none,hinglish,synthetic
+syn_0082,Aapka UPI PIN expire ho gaya hai. Naya PIN set karne ke liye http://icici-apply.in par jaayein. Thank you.,scam,otp_phishing,hinglish,synthetic
+syn_0083,Diwali sale shuru! Sabhi products par 40% tak ki chhoot. Shop at TechBazaar.,spam,none,hinglish,synthetic
+syn_0084,Can you send me the slides before the meeting at 12?,safe,none,english,synthetic
+syn_0085,"Aapki EMI Rs 3,150 kal ko deduct hogi. Kripya account me balance rakhein. -Axis Bank",safe,none,hinglish,synthetic
+syn_0086,"Dear Customer, SBI: Unauthorised login detected. S h a r e the OTP sent to your phone to secure your account. Call 9494312006",scam,otp_phishing,english,synthetic
+syn_0087,"Amit, meeting 7 baje shift ho gayi hai, conference room B me aa jana.",safe,none,hinglish,synthetic
+syn_0088,"Aapki EMI Rs 2,999 kal ko deduct hogi. Kripya account me balance rakhein. -Kotak Bank",safe,none,hinglish,synthetic
+syn_0089,"URGENT: Refund of Rs 1,200 pending hai. OTP batayein aur paisa turant wapas aayega. Call 9077159417 Ignore na karein.",scam,otp_phishing,hinglish,synthetic
+syn_0090,"Important: Aap 25,000 ke winneeeer hain! Apna naam aur bank detailllls 9008062320 par bhejeiiiin.",scam,lottery,hinglish,synthetic
+syn_0091,"Dear Customer, Pre-approved loan Rs 25,000 bina documents ke! Sirf 5 minute me paisa account me. Apply: https://apply-secure.top/AzX7DO",scam,loan,hinglish,synthetic
+syn_0092,Get 20% off on your next purchase at FreshMart. Use code SAVE20. Reply STOP to unsubscribe.,spam,none,english,synthetic
+syn_0093,UrbanKart Restaurant: Buy 1 Get 1 free every Tuesday. Reservation ke liye call karein 91966 71483.,spam,none,hinglish,synthetic
+syn_0094,Join our free webinar on digital marketing this Saturday. Register at MegaMobiles Academy.,spam,none,english,synthetic
+syn_0095,This is a final notice from the cyber cell. Your Aadhaar is linked to a fraud case. Call 9585417926 immediately. T&C apply.,scam,impersonation,english,synthetic
+syn_0096,Your package will arrive today between 2 PM and 6 PM. Delivery partner: Neha. Share OTP 374650 only at the door.,safe,none,english,synthetic
+syn_0097,"Office se nikal gaya hoon, 10 min me pahunchta hoon.",safe,none,hinglish,synthetic
+syn_0098,Free delivery on your first order! Code NEW70. Order now on StyleHub.,spam,none,english,synthetic
+syn_0099,"Important: Aapke account se Rs 5,000 debit ho rahe hain. Cancel karne ke liye O_T_P s_h_a_r_e karein 9558342990 J_a_l_d_i karein.",scam,otp_phishing,hinglish,synthetic
+syn_0100,"Class cancel ho gayi hai, cafe me milte hain.",safe,none,hinglish,synthetic
+syn_0101,"Notice: Aap 10,000 ke wiinner hain! Apna naam aur bank detaiiiils 72396 93729 par bbbbhejein. Jaldi karein.",scam,lottery,hinglish,synthetic
+syn_0102,"Sunday ko Amit ki shaadi hai, gift le liya kya?",safe,none,hinglish,synthetic
+syn_0103,"SBI reminder: kabhi bhi OTP, PIN ya CVV kisi ke saath share na karein. Bank aapse ye kabhi nahi maangta.",safe,none,hinglish,synthetic
+syn_0104,"Dear customer, aapke account se Rs 1,200 kal ko debit hue hain. Agar ye aapne nahi kiya to bank ki helpline par sampark karein. -Axis Bank",safe,none,hinglish,synthetic
+syn_0105,Your appointment with Dr. Sunita is confirmed for kal at 3 PM. Reply C to cancel.,safe,none,english,synthetic
+syn_0106,Admissions open for the 2027 batch. Call 90002 60294 for details.,spam,none,english,synthetic
+syn_0107,"Hiring! Data entry job, salary 5 l a k h/month. Pehle registration fee deni hogi. Contact 90686 89064",scam,job,hinglish,synthetic
+syn_0108,"Showroom me naye phones aaye hain, exchange offer ke saath. Visit StyleHub aaj hi.",spam,none,hinglish,synthetic
+syn_0109,"Dear SBI user, your PAN is not linked. Account 5usp3nd3d in 24 hours. V3r1fy n0w https://l0g1n-update.top/OIRpFq T&C apply.",scam,kyc,english,synthetic
+syn_0110,Free delivery on your first order! Code NEW20. Order now on TechBazaar.,spam,none,english,synthetic
+syn_0111,"Showroom me naye phones aaye hain, exchange offer ke saath. Visit SpiceGarden aaj hi.",spam,none,hinglish,synthetic
+syn_0112,URGENT: Aapke account se Rs 780 debit ho rahe hain. Cancel karne ke liye OTP share karein 7139192495 Thank you.,scam,otp_phishing,hinglish,synthetic
+syn_0113,URGENT: Aapka Bank of Baroda account verify karna baaki hai. 2 ghante me update nahi kiya to khata band ho jayega. cutt.ly/0Fi7Fl,scam,kyc,hinglish,synthetic
+syn_0114,New arrivals are here! Visit FitZone today and enjoy up to 20% off.,spam,none,english,synthetic
+syn_0115,"Showroom me naye phones aaye hain, exchange offer ke saath. Visit MegaMobiles aaj hi.",spam,none,hinglish,synthetic
+syn_0116,"Thanks for the help yesterday, really appreciate it Anjali.",safe,none,english,synthetic
+syn_0117,Important: URGENT: ICICI Bank net banking band hone wali hai. KYC complete karne ke liye cutt.ly/BYOvfZ par login karein. Thank you.,scam,kyc,hinglish,synthetic
+syn_0118,Get 70% off on your next purchase at FFFFitZone. Use code SAVE70. Reply STTTTOP to unsubscribe.,spam,none,english,synthetic
+syn_0119,"Your Kotak Bank credit card statement of Rs 3,150 is generated. Due date kal. Pay via the official app.",safe,none,english,synthetic
+syn_0120,Can you send me the slides before the meeting at 10?,safe,none,english,synthetic
+syn_0121,Your Axis Bank account will be blocked today. Uрdаtе your KYс immеdiatеlу: cutt.ly/fr5pyz T&C apply.,scam,kyc,english,synthetic
+syn_0122,"Dear SBI user, your PAN is not linked. Account suspended in 24 hours. Verify now bit.ly/0RLZ5T T&C apply.",scam,kyc,english,synthetic
+syn_0123,"Rs 3,150 credited to your A/c XX7966 on 18-Jun via UPI. -Canara Bank",safe,none,english,synthetic
+syn_0124,"Rent Rs 1,200 transfer kar diya hai, confirm kar dena.",safe,none,hinglish,synthetic
+syn_0125,"Important: SBI Alert: Aapka PAN card update nahi hai, account 24 ghante me block hoga. Click karein https://update-verify.top/sDe0G9 Aaj hi.",scam,kyc,hinglish,synthetic
+syn_0126,Kya haal hai Amit? Weekend pe movie chalein?,safe,none,hinglish,synthetic
+syn_0127,"Notice: Sirf Rs 3,500 lagao aur har hafte double karo. Limited seats. WhatsApp 9101650396 Ignore na karein.",scam,investment,hinglish,synthetic
+syn_0128,"Dear customer, aapke account se Rs 3,150 30/11 ko debit hue hain. Agar ye aapne nahi kiya to bank ki helpline par sampark karein. -Canara Bank",safe,none,hinglish,synthetic
+syn_0129,Admissions open for the 2027 batch. Call 7505612727 for details.,spam,none,english,synthetic
+syn_0130,"Running late, will reach in 30 minutes.",safe,none,english,synthetic
+syn_0131,Aapka UPI PIN expire ho gaya hai. Naya PIN set karne ke liye tinyurl.com/apply-refund par jaayein. T&C apply.,scam,otp_phishing,hinglish,synthetic
+syn_0132,Aapka favourite StyleHub ab online! Pehle order par 20% cashback. App download karein.,spam,none,hinglish,synthetic
+syn_0133,"Notice: Work from home job. Daily Rs 3,500 payment. Registration fee Rs 300. Join: cutt.ly/yXYC8r",scam,job,hinglish,synthetic
+syn_0134,"Free iPhone jeetne ka mauka! Aaj hi https://kyc-refund.xyz/claim par register karein, sirf aaj ke liye.",scam,lottery,hinglish,synthetic
+syn_0135,"Thanks for the help yesterday, really appreciate it Rahul.",safe,none,english,synthetic
+syn_0136,"Sunday ko Anjali ki shaadi hai, gift le liya kya?",safe,none,hinglish,synthetic
+syn_0137,Alert! Refund of Rs 450 pending hai. OTP batayein aur paisa turant wapas aayega. Call 6530379022 Aaj hi.,scam,otp_phishing,hinglish,synthetic
+syn_0138,"Doctor ka appointment kal 2 baje confirm hai, report saath le aana.",safe,none,hinglish,synthetic
+syn_0139,Happy birthday Rahul! Party kab de raha hai?,safe,none,hinglish,synthetic
+syn_0140,Naye batch ka admission shuru. 50% scholarship ke liye call karein 9139860017.,spam,none,hinglish,synthetic
+syn_0141,Your appointment with Dr. Amit is confirmed for 01-Dec at 4 PM. Reply C to cancel.,safe,none,english,synthetic
+syn_0142,Shaadi season offer: jewellery par making charges me 70% ki chhoot. StyleHub Jewellers.,spam,none,hinglish,synthetic
+syn_0143,"Important: F.r.e.e iPhone j.e.e.t.n.e ka mauka! A.a.j hi http://pnb-offer.in par r.e.g.i.s.t.e.r karein, sirf aaj ke liye. T&C apply.",scam,lottery,hinglish,synthetic
+syn_0144,"Kal 12 baje office me milte hain, late mat hona Karan.",safe,none,hinglish,synthetic
+syn_0145,"Dear Customer, Dear consumer aapka bijli ka bill pending hai. A.a.j raat 9:30 baje connection kat jayega. T.u.r.a.n.t call karein 8656105138",scam,utility,hinglish,synthetic
+syn_0146,Admissions open for the 2027 batch. Call 9154444279 for details.,spam,none,english,synthetic
+syn_0147,New arrivals are here! Visit TechBazaar today and enjoy up to 60% off.,spam,none,english,synthetic
+syn_0148,"HR: Aapki joining date 18-Jun hai, original documents saath laayein.",safe,none,hinglish,synthetic
+syn_0149,"Bhai economics ke notes bhej de, kal exam hai.",safe,none,hinglish,synthetic
+syn_0150,You have won Rs 5 lakh in the Lucky Draw! Claim now: tinyurl.com/bank-login,scam,lottery,english,synthetic
+syn_0151,Shaadi season offer: jewellery par making c h a r g e s me 70% ki c h h o o t. FitZone Jewellers.,spam,none,hinglish,synthetic
+syn_0152,"Hiring! Data entry job, salary 1,00,000/month. Pehle registration fee deni hogi. Contact 90483 23851 Thank you.",scam,job,hinglish,synthetic
+syn_0153,"Meera, meeting 6 baje shift ho gayi hai, conference room B me aa jana.",safe,none,hinglish,synthetic
+syn_0154,Admissions open for the 2027 batch. Call 8829851860 for de741ls.,spam,none,english,synthetic
+syn_0155,U R G E N T: Aapka resume shortlist hua hai. Joining ke liye security deposit Rs 1500 bhejein. Call 8666937405 A a j hi.,scam,job,hinglish,synthetic
+syn_0156,Aapka favourite StyleHub ab online! Pehle order par 30% cashback. App download karein.,spam,none,hinglish,synthetic
+syn_0157,"Important: Congratulations! Aapka mobile number KBC lucky draw me select hua hai. 10,000 jeetne ke liye 8464008599 par call karein. Thank you.",scam,lottery,hinglish,synthetic
+syn_0158,Get 70% off on your next purchase at SpiceGarden. Use code SAVE70. Reply STOP to unsubscribe.,spam,none,english,synthetic
+syn_0159,UrbanKart Restaurant: Buy 1 Get 1 free every Tuesday. Reservation ke liye call karein 6217513451.,spam,none,hinglish,synthetic
+syn_0160,"Alert! Electricity department: Aapka meter update nahi hai, supply band hogi. Update karein https://apply-kyc.xyz/update Aaj hi.",scam,utility,hinglish,synthetic
+syn_0161,"Dear Customer, Frее iPhone jеetnе ka mauka! аaj hi https://vеrіfу-bank.top/8DiIMW par rеgistеr karein, sirf aaj ke liye. T&C apply.",scam,lottery,hinglish,synthetic
+syn_0162,480770 is your OTP to login to HDFC Bank NetBanking. Valid for 10 minutes. Never share your OTP.,safe,none,english,synthetic
+syn_0163,"Dear Customer, Bijli vibhag: Pichle bill ka bhugtan nahi hua. Aaj hi 92610 21972 par contact karein varna connection kat diya jayega.",scam,utility,hinglish,synthetic
+syn_0164,"Pitaji ko aaj hospital le jana hai, tu 12 baje free hai kya?",safe,none,hinglish,synthetic
+syn_0165,Free delivery on your first order! Code NEW40. Order now on UrbanKart.,spam,none,english,synthetic
+syn_0166,"Notice: Aapka order atka hua hai, confirm karne ke liye OTP share karein aur tinyurl.com/login-update par address update karein.",scam,delivery,hinglish,synthetic
+syn_0167,Diwali sale shuru! Sabhi products par 30% tak ki chhoot. Shop at UrbanKart.,spam,none,hinglish,synthetic
+syn_0168,"Your electricity bill of Rs 2,999 is due on 05/05. Pay on the official portal https://www.hdfcbank.com or the app.",safe,none,english,synthetic
+syn_0169,"Showroom me naye phones aaye hain, exchange offer ke saath. Visit BookNest aaj hi.",spam,none,hinglish,synthetic
+syn_0170,"Running late, will reach in 45 minutes.",safe,none,english,synthetic
+syn_0171,"Kotak Bank reminder: kabhi bhi OTP, PIN ya CVV kisi ke saath share na karein. Bank aapse ye kabhi nahi maangta.",safe,none,hinglish,synthetic
+syn_0172,613618 is your OTP to login to PNB NetBanking. Valid for 10 minutes. Never share your OTP.,safe,none,english,synthetic
+syn_0173,"Rent Rs 12,500 transfer kar diya hai, confirm kar dena.",safe,none,hinglish,synthetic
+syn_0174,Aapka parcel customs me ruka hai. Delivery ke liye Rs 49 pay karein: https://reward-login.xyz/login Thank you.,scam,delivery,hinglish,synthetic
+syn_0175,"Dear Customer, Package undelivered due to incomplete address. Update within 12 hours: tinyurl.com/claim-update",scam,delivery,english,synthetic
+syn_0176,Diwali sale shuru! Sabhi products par 60% tak ki chhoot. Shop at TechBazaar.,spam,none,hinglish,synthetic
+syn_0177,"336471 is your OTP for transaction of Rs 1,200 at a fuel station. Do not share this OTP with anyone. -SBI",safe,none,english,synthetic
+syn_0178,Join our free webinar on digital marketing this Saturday. Register at FreshMart Academy.,spam,none,english,synthetic
+syn_0179,"Aapke account se Rs 12,500 debit ho rahe hain. Cancel karne ke liye OTP share karein 7186229763",scam,otp_phishing,hinglish,synthetic
+syn_0180,"Refund of Rs 5,000 pending hai. OTP batayein aur paisa turant wapas aayega. Call 75937 18587 Ignore na karein.",scam,otp_phishing,hinglish,synthetic
+syn_0181,"Important: Aapke account se Rs 5,000 debit ho rahe hain. Cancel karne ke liye OTP share karein 8238134138 Aaj hi.",scam,otp_phishing,hinglish,synthetic
+syn_0182,Reminder: team stand-up kal 11 baje hai.,safe,none,hinglish,synthetic
+syn_0183,"Sunday ko Ravi ki shaadi hai, gift le liya kya?",safe,none,hinglish,synthetic
+syn_0184,Alert! Kotak Bank Support: Card block hone se bachane ke liye aapke phone par aaya OTP is number par bhejein: 7210232815 T&C apply.,scam,otp_phishing,hinglish,synthetic
+syn_0185,"Pitaji ko aaj hospital le jana hai, tu 5 baje free hai kya?",safe,none,hinglish,synthetic
+syn_0186,Your PNB credit card statement of Rs 780 is generated. Due date 05/05. Pay via the official app.,safe,none,english,synthetic
+syn_0187,"Rahul, meeting 12 baje shift ho gayi hai, conference room B me aa jana.",safe,none,hinglish,synthetic
+syn_0188,Aapka UPI PIN expire ho gaya hai. Naya PIN set karne ke liye tinyurl.com/claim-apply par jaayein.,scam,otp_phishing,hinglish,synthetic
+syn_0189,"222191 is your OTP for transaction of Rs 1,200 at a grocery store. Do not share this OTP with anyone. -HDFC Bank",safe,none,english,synthetic
+syn_0190,"Tera charger mere paas reh gaya, kal de dunga.",safe,none,hinglish,synthetic
+syn_0191,"772021 is your OTP for transaction of Rs 12,500 at a fuel station. Do not share this OTP with anyone. -Axis Bank",safe,none,english,synthetic
+syn_0192,Your Kotak Bank account will be blocked today. Update your KYC immediately: https://claim-reward.xyz/secure Act now.,scam,kyc,english,synthetic
+syn_0193,Aapka favourite TechBazaar ab online! Pehle order par 70% cashback. App download karein.,spam,none,hinglish,synthetic
+syn_0194,TechBazaar: Flat 60% off on shirts aur jeans. Sirf is weekend. T&C apply.,spam,none,hinglish,synthetic
+syn_0195,"Important: PNB Alert: Aapka PAN card update nahi hai, account 24 ghante me block hoga. Click karein bit.ly/GPmpGX Aaj hi.",scam,kyc,hinglish,synthetic
+syn_0196,Important: Aapka loan approve ho gaya hai. Disbursal ke liye insurance charge Rs 2000 bhejein. Call 8400281957,scam,loan,hinglish,synthetic
+syn_0197,Your electricity bill of Rs 780 is due on kal. Pay on the official portal https://www.bescom.co.in or the app.,safe,none,english,synthetic
+syn_0198,Your Bank of Baroda account will be blосkеd tоdау. Update your Kус іmmеdіаtеlу: bit.ly/Pde0Ig,scam,kyc,english,synthetic
+syn_0199,"Thanks for the help yesterday, really appreciate it Neha.",safe,none,english,synthetic
+syn_0200,Aapke liye special recharge offer: Rs 450 me 28 din ka plan. 4bh1 recharge karein app se.,spam,none,hinglish,synthetic
+syn_0201,Aapka order #6626051 kal tak deliver ho jayega. Track karne ke liye app kholein.,safe,none,hinglish,synthetic
+syn_0202,Aapke naam par ek parcel me drugs mile hain. CBI officer se baat karne ke liye abhi call karein 76426 94199 Aaj hi.,scam,impersonation,hinglish,synthetic
+syn_0203,"Aapki EMI Rs 12,500 18-Jun ko deduct hogi. Kripya account me balance rakhein. -Kotak Bank",safe,none,hinglish,synthetic
+syn_0204,"Dear customer, aapke account se Rs 1,200 12/04 ko debit hue hain. Agar ye aapne nahi kiya to bank ki helpline par sampark karein. -Bank of Baroda",safe,none,hinglish,synthetic
+syn_0205,ALERT: Your PNB account will be blocked today. Update your KYC immediately: http://axis-reward.in Act now.,scam,kyc,english,synthetic
+syn_0206,"Your electricity bill of Rs 3,150 is due on kal. Pay on the official portal https://www.irctc.co.in or the app.",safe,none,english,synthetic
+syn_0207,Congratulations! Aapka mobile number KBC lucky draw me select hua hai. 5 lakh jeetne ke liye 7332536593 par call karein. Ignore na karein.,scam,lottery,hinglish,synthetic
+syn_0208,"HR: Aapki joining date kal hai, original documents saath laayein.",safe,none,hinglish,synthetic
+syn_0209,Happy birthday Karan! Party kab de raha hai?,safe,none,hinglish,synthetic
+syn_0210,Notice: Ravi ji aapka PNB KYC pending hai. Turant verify karein warna account suspend. Call 86321 22330 Thank you.,scam,kyc,hinglish,synthetic
+syn_0211,"Aapke liye special recharge offer: Rs 2,999 me 28 din ka plan. Abhi recharge karein app se.",spam,none,hinglish,synthetic
+syn_0212,Join our free webinar on digital marketing this Saturday. Register at TechBazaar Academy.,spam,none,english,synthetic
+syn_0213,"Dear Customer, Aapka resume shortlist hua hai. Joining ke liye security deposit Rs 1500 bhejein. Call 87322 13783",scam,job,hinglish,synthetic
+syn_0214,Your gas connection will be disconnected today. Pay the pending bill via http://hdfc-reward.in,scam,utility,english,synthetic
+syn_0215,"HR: Aapki joining date 01-Dec hai, original documents saath laayein.",safe,none,hinglish,synthetic
+syn_0216,Reminder: team stand-up kal 3 baje hai.,safe,none,hinglish,synthetic
+syn_0217,Fre3 delivery on y.o.u.r f.i.r.s.t order! Code NEW70. Order n0w on StyleHub.,spam,none,english,synthetic
+syn_0218,"Important: Ghar baithe k-a-m-a-o Rs 3,500 har din! Part time job, koi experience nahi chahiye. WhatsApp karein 90362 51557 J-a-l-d-i karein.",scam,job,hinglish,synthetic
+syn_0219,Admissions open for the 2027 batch. Call 73600 39504 for details.,spam,none,english,synthetic
+syn_0220,URGENT: Priya ji aapka Kotak Bank KYC pending hai. Turant verify karein warna account suspend. Call 6602077642 Ignore na karein.,scam,kyc,hinglish,synthetic
+syn_0221,Yaar economics ka lecture record kiya tha kya? Mujhse miss ho gaya.,safe,none,hinglish,synthetic
+syn_0222,"Dear Customer, Aapke SIM ka verification baaki hai, 2 ghante me band ho jayegi. Call karein 98465 14191 Ignore na karein.",scam,impersonation,hinglish,synthetic
+syn_0223,"Bhai maths ke notes bhej de, kal exam hai.",safe,none,hinglish,synthetic
+syn_0224,"Rs 5,000 credited to your A/c XX7506 on 05/05 via UPI. -Canara Bank",safe,none,english,synthetic
+syn_0225,"Dear Customer, WhatsApp lucky draw: Aapne Rs 25 lakh jeete hain. Processing fee Rs 500 bhejein aur paise paayein. http://icici-offer.in Aaj hi.",scam,lottery,hinglish,synthetic
+syn_0226,"Thanks for the help yesterday, really appreciate it Sandeep.",safe,none,english,synthetic
+syn_0227,Alert! Pre-approved loan Rs 5 lakh bina documents ke! Sirf 5 minute me paisa account me. Apply: https://update-login.xyz/verify Jaldi karein.,scam,loan,hinglish,synthetic
+syn_0228,"Pooja, meeting 5 baje shift ho gayi hai, conference room B me aa jana.",safe,none,hinglish,synthetic
+syn_0229,"URGENT: Aapke account se Rs 3,150 debit ho rahe hain. Cancel karne ke liye OTP share karein 9337129589 Ignore na karein.",scam,otp_phishing,hinglish,synthetic
+syn_0230,Aapka favourite BookNest ab online! Pehle order par 70% cashback. App download karein.,spam,none,hinglish,synthetic
+syn_0231,"Dear PNB user, your PAN is not linked. Account suspended in 24 hours. Verify now https://claim-bank.xyz/verify T&C apply.",scam,kyc,english,synthetic
+syn_0232,"Dear Customer, Guaranteed 3x returns in 30 din! Crypto trading group join karein: https://update-update.xyz/apply T&C apply.",scam,investment,hinglish,synthetic
+syn_0233,StyleHub: Flat 70% off on shirts aur jeans. Sirf is weekend. T&C apply.,spam,none,hinglish,synthetic
+syn_0234,Alert! Low CIBIL? No problem! Loan Rs 25 lakh guaranteed. Abhi apply karein cutt.ly/WgHo9R Aaj hi.,scam,loan,hinglish,synthetic
+syn_0235,"Aapke account se Rs 2,999 debit ho rahe hain. Cancel karne ke liye OTP share karein 82228 05377 Jaldi karein.",scam,otp_phishing,hinglish,synthetic
+syn_0236,"Dear customer, aapke account se Rs 2,999 05/05 ko debit hue hain. Agar ye aapne nahi kiya to bank ki helpline par sampark karein. -PNB",safe,none,hinglish,synthetic
+syn_0237,Canara Bank: Aapka KYC update due hai. Kripya apni nazdiki branch jaayein ya official app use karein. Kisi ko OTP ya link share na karein.,safe,none,hinglish,synthetic
+syn_0238,"Important: Fr33 iPhone j337n3 ka mauka! Aaj hi bit.ly/E1HSa2 par register karein, sirf aaj ke liye.",scam,lottery,hinglish,synthetic
+syn_0239,"Dear customer, aapke account se Rs 450 30/11 ko debit hue hain. Agar ye aapne nahi kiya to bank ki helpline par sampark karein. -Bank of Baroda",safe,none,hinglish,synthetic
+syn_0240,"Like aur subscribe karke paise kamaye. Task complete karo, Rs 499 turant. Telegram: https://claim-bank.top/RQh92f",scam,job,hinglish,synthetic
+syn_0241,URGENT: Aapke account se Rs 450 debit ho rahe hain. Cancel karne ke liye OTP share karein 9523610921,scam,otp_phishing,hinglish,synthetic
+syn_0242,URGENT: Instant loan chahiye? Aadhaar se turant 5 lakh milega. Pehle processing fee Rs 999 pay karein. https://update-refund.xyz/bank Jaldi karein.,scam,loan,hinglish,synthetic
+syn_0243,"Rs 450 debited from A/c XX6986 on 05/05. Avl bal Rs 42,010. If not you, call the number on your card. -Kotak Bank",safe,none,english,synthetic
+syn_0244,"Important: Stock tips: Aaj ka sure-shot call, 100% profi7. VIP group join karein http://icici-update.in. Sirf Rs 8,999 depo517. Thank you.",scam,investment,hinglish,synthetic
+syn_0245,Diwali sale shuru! Sabhi products par 30% tak ki chhoot. Shop at FitZone.,spam,none,hinglish,synthetic
+syn_0246,"Alert! Congratulations! Aapka mobile number KBC lucky draw me select hua hai. 10,000 jeetne ke liye 8883170107 par call karein. Jaldi karein.",scam,lottery,hinglish,synthetic
+syn_0247,"Train 10 minute late hai, station pe wait mat karna.",safe,none,hinglish,synthetic
+syn_0248,"Sunday ko Karan ki shaadi hai, gift le liya kya?",safe,none,hinglish,synthetic
+syn_0249,Shaadi season offer: jewellery par making charges me 50% ki chhoot. FitZone Jewellers.,spam,none,hinglish,synthetic
+syn_0250,Important: Guaranteed 3x returns in 30 din! Crypto trading group join karein: https://login-reward.xyz/reward Ignore na karein.,scam,investment,hinglish,synthetic
+syn_0251,SpiceGarden: Flat 70% off on shirts aur jeans. Sirf is weekend. T&C apply.,spam,none,hinglish,synthetic
+syn_0252,"URGENT: Like aur subscribe karke paise kamaye. Task complete karo, Rs 300 turant. Telegram: https://apply-kyc.top/DxBA9R T&C apply.",scam,job,hinglish,synthetic
+syn_0253,"Your ICICI Bank credit card statement of Rs 12,500 is generated. Due date 30/11. Pay via the official app.",safe,none,english,synthetic
+syn_0254,URGENT: Aapka SBI account verify karna baaki hai. 2 ghante me update nahi kiya to khata band ho jayega. https://reward-login.xyz/refund,scam,kyc,hinglish,synthetic
+syn_0255,"Rs 1,200 debited from A/c XX0783 on 12/04. Avl bal Rs 1,05,200. If not you, call the number on your card. -ICICI Bank",safe,none,english,synthetic
+syn_0256,"Rs 1,200 debited from A/c XX6230 on 05/05. Avl bal Rs 42,010. If not you, call the number on your card. -Axis Bank",safe,none,english,synthetic
+syn_0257,Get 30% off on your next purchase at SpiceGarden. Use code SAVE30. Reply STOP to unsubscribe.,spam,none,english,synthetic
+syn_0258,"Rent Rs 3,150 transfer kar diya hai, confirm kar dena.",safe,none,hinglish,synthetic
+syn_0259,SpiceGarden Restaurant: Buy 1 Get 1 free every Tuesday. Reservation ke liye call karein 73619 49624.,spam,none,hinglish,synthetic
+syn_0260,URGENT: Work from home job. Daily Rs 750 payment. Registration fee Rs 300. Join: cutt.ly/Tq3tlA,scam,job,hinglish,synthetic
+syn_0261,"Alert! WhatsApp lucky draw: Aapne Rs 2,50,000 jeete hain. Processing fee Rs 500 bhejein aur paise paayein. https://refund-bank.top/9MGE2s",scam,lottery,hinglish,synthetic
+syn_0262,Your IRCTC ticket PNR 3235590 is confirmed. Check status at https://www.hdfcbank.com.,safe,none,english,synthetic
+syn_0263,India Post: Aapka package deliver nahi ho paya. Address update karein tinyurl.com/verify-login nahi to wapas bheja jayega. T&C apply.,scam,delivery,hinglish,synthetic
+syn_0264,Instant loan chahiye? Aadhaar se turant 25 lakh milega. Pehle processing fee Rs 999 pay karein. cutt.ly/Is1DNS Thank you.,scam,loan,hinglish,synthetic
+syn_0265,"Dear Customer, Your gas connection will be disconnectedd todday. Payy the pennding bill via https://login-updateee.xyz/verify",scam,utility,english,synthetic
+syn_0266,"Office se nikal gaya hoon, 15 min me pahunchta hoon.",safe,none,hinglish,synthetic
+syn_0267,"Dear Customer, You have w o n Rs 25,000 in the L u c k y Draw! Claim n o w: tinyurl.com/bank-l o g i n Thank you.",scam,lottery,english,synthetic
+syn_0268,"Vikram, meeting 3 baje shift ho gayi hai, conference room B me aa jana.",safe,none,hinglish,synthetic
+syn_0269,Package undelivered due to incomplete address. Update within 12 hours: tinyurl.com/bank-offer T&C apply.,scam,delivery,english,synthetic
+syn_0270,"Your ICICI Bank credit card statement of Rs 12,500 is generated. Due date 12/04. Pay via the official app.",safe,none,english,synthetic
+syn_0271,This is a final notice from the cyber cell. Your Aadhaar is linked to a fraud case. Call 8162431807 immediately.,scam,impersonation,english,synthetic
+syn_0272,"Notice: Pre-approved loan Rs 10,000 bina documents ke! Sirf 5 minute me paisa account me. Apply: http://sbi-offer.in Jaldi karein.",scam,loan,hinglish,synthetic
+syn_0273,"Notice: Aapka order atka hua hai, confirm karne ke liye OTP share karein aur https://kyc-secure.top/ZZdPaR par address update karein.",scam,delivery,hinglish,synthetic
+syn_0274,"Bijli ka bill Rs 1,200 2 Jul tak bharna hai. Official app se payment karein.",safe,none,hinglish,synthetic
+syn_0275,Your package will arrive today between 2 PM and 6 PM. Delivery partner: Priya. Share OTP 091024 only at the door.,safe,none,english,synthetic
+syn_0276,"Stock tips: Aaj ka sure-shot call, 100% profit. VIP group join karein tinyurl.com/login-verify. Sirf Rs 8,999 deposit.",scam,investment,hinglish,synthetic
+syn_0277,New arrivals are here! Visit SpiceGarden today and enjoy up to 40% off.,spam,none,english,synthetic
+syn_0278,Bijli ka bill Rs 780 12/04 tak bharna hai. Official app se payment karein.,safe,none,hinglish,synthetic
+syn_0279,Bijli ka bill Rs 780 01-Dec tak bharna hai. Official app se payment karein.,safe,none,hinglish,synthetic
+syn_0280,"ALERT: Your personal loan of Rs 2,50,000 is approved. Pay Rs 1500 file charge to receive funds. https://login-reward.top/rlniNQ",scam,loan,english,synthetic
+syn_0281,"URGENT: Hiring! Data entry job, salary 50,000/month. Pehle registration fee deni hogi. Contact 85848 53715 Jaldi karein.",scam,job,hinglish,synthetic
+syn_0282,MegaMobiles: Flat 50% off on shirts aur jeans. Sirf is weekend. T&C apply.,spam,none,hinglish,synthetic
+syn_0283,Aapke liye special recharge offer: Rs 450 me 28 din ka plan. Abhi recharge karein app se.,spam,none,hinglish,synthetic
+syn_0284,Diwali sale shuru! Sabhi products par 30% tak ki chhoot. Shop at FreshMart.,spam,none,hinglish,synthetic
+syn_0285,"Running late, will reach in 20 minutes.",safe,none,english,synthetic
+syn_0286,Aapke liye special recharge offer: Rs 780 me 28 din ka plan. Abhi recharge karein app se.,spam,none,hinglish,synthetic
+syn_0287,"Aapke liye special recharge offer: Rs 5,000 me 28 din ka plan. Abhi recharge karein app se.",spam,none,hinglish,synthetic
+syn_0288,"Pitaji ko aaj hospital le jana hai, tu 3 baje free hai kya?",safe,none,hinglish,synthetic
+syn_0289,Join our free webinar on digital marketing this Saturday. Register at SpiceGarden Academy.,spam,none,english,synthetic
+syn_0290,"Your Axis Bank credit card statement of Rs 5,000 is generated. Due date 30/11. Pay via the official app.",safe,none,english,synthetic
+syn_0291,Get 30% off on your next purchase at FreshMart. Use code S-A-V-E30. Reply STOP to u-n-s-u-b-s-c-r-i-b-e.,spam,none,english,synthetic
+syn_0292,Important: Guaranteed 3x returns in 30 din! Crypto trading group join karein: https://login-login.xyz/update,scam,investment,hinglish,synthetic
+syn_0293,FitZone: Flat 20% off on shirts aur je4n5. Sirf is weekend. T&C apply.,spam,none,hinglish,synthetic
+syn_0294,"Kal 4 baje station me milte hain, late mat hona Meera.",safe,none,hinglish,synthetic
+syn_0295,Alert! Canara Bank Support: Card block hone se bachane ke liye aapke phone par aaya OTP is number par bhejein: 9443147125 Thank you.,scam,otp_phishing,hinglish,synthetic
+syn_0296,Get 70% off on your next purchase at MegaMobiles. Use code SAVE70. Reply STOP to unsubscribe.,spam,none,english,synthetic
+syn_0297,Your IRCTC ticket PNR 2791244 is confirmed. Check status at https://www.bescom.co.in.,safe,none,english,synthetic
+syn_0298,Get 20% off on your next purchase at MegaMobiles. Use code SAVE20. Reply STOP to unsubscribe.,spam,none,english,synthetic
+syn_0299,This is a final notice from the cyber cell. Your Aadhaar is linked to a fraud case. Call 8966394223 immediately.,scam,impersonation,english,synthetic
+syn_0300,Your gas connection will be disconnected tod4y. Pay the pendingggg bill via https://upddddate-offer.xyz/refund T&C apply.,scam,utility,english,synthetic
+syn_0301,"Class cancel ho gayi hai, station me milte hain.",safe,none,hinglish,synthetic
+syn_0302,Notice: URG3NT: HDFC Bank net banking band hone wali hai. Kус complete karne ke liye https://secure-vеrіfу.xyz/bank par lоgіn karein. Thank you.,scam,kyc,hinglish,synthetic
+syn_0303,Kotak Bank: Unauthorised login detected. Share the OTP sent to your phone to secure your account. Call 7704878458 Thank you.,scam,otp_phishing,english,synthetic
+syn_0304,"Kal 4 baje office me milte hain, late mat hona Karan.",safe,none,hinglish,synthetic
+syn_0305,"Sunday ko Priya ki shaadi hai, gift le liya kya?",safe,none,hinglish,synthetic
+syn_0306,Bank of Baroda: Aapka KYC update due hai. Kripya apni nazdiki branch jaayein ya official app use karein. Kisi ko OTP ya link share na karein.,safe,none,hinglish,synthetic
+syn_0307,"Notice: Aapke A4dha4r aur PAN link nahi hain, HDFC Bank account fr3ez3 hoga. Abhi l1nk karein: https://rew4rd-cla1m.top/dTEmxI Ignore na karein.",scam,kyc,hinglish,synthetic
+syn_0308,"Canara Bank reminder: kabhi bhi OTP, PIN ya CVV kisi ke saath share na karein. Bank aapse ye kabhi nahi maangta.",safe,none,hinglish,synthetic
+syn_0309,URGENT: Aapke naam par ek parcel me drugs mile hain. CBI officer se baat karne ke liye abhi call karein 6085238024,scam,impersonation,hinglish,synthetic
+syn_0310,TechBazaar: Flat 50% off on shirts aur jeans. Sirf is weekend. T&C apply.,spam,none,hinglish,synthetic
+syn_0311,"Kal 3 baje office me milte hain, late mat hona Sandeep.",safe,none,hinglish,synthetic
+syn_0312,"URGENT: Ghar baithe kamao Rs 2,000 har din! Part time job, koi experience nahi chahiye. WhatsApp karein 9016659413 Aaj hi.",scam,job,hinglish,synthetic
+syn_0313,"Office se nikal gaya hoon, 45 min me pahunchta hoon.",safe,none,hinglish,synthetic
+syn_0314,Alerrrrt! Aapka lloan approve ho gaya hai. D.i.s.b.u.r.s.a.l ke l.i.y.e insurance charge Rs 2000 bheeeejein. Call 6106724329 T&C apply.,scam,loan,hinglish,synthetic
+syn_0315,Aapka favourite UrbanKart ab online! Pehle order par 50% cashback. App download karein.,spam,none,hinglish,synthetic
+syn_0316,URGENT: HDFC Bank net banking band hone wali hai. KYC complete karne ke liye cutt.ly/qrc5Xl par login karein. Thank you.,scam,kyc,hinglish,synthetic
+syn_0317,"Work from home job. Daily Rs 2,000 payment. Registration fee Rs 300. Join: https://reward-claim.top/2ZZJRX Jaldi karein.",scam,job,hinglish,synthetic
+syn_0318,"Hiring! Data entry job, salary 2,50,000/month. Pehle registration fee deni hogi. Contact 70559 77221 T&C apply.",scam,job,hinglish,synthetic
+syn_0319,Yaar OS ka lecture record kiya tha kya? Mujhse miss ho gaya.,safe,none,hinglish,synthetic
+syn_0320,"Notice: Aapke SIM ka verification baaki hai, 2 ghante me band ho jayegi. Call karein 7348068616 Thank you.",scam,impersonation,hinglish,synthetic
+syn_0321,"Dear Customer, Pre-approved l0an Rs 5 lakkh bina documents ke! Sirf 5 minute me pa154 account me. Apply: https://claaaim-ccclaim.xyz/upppdate",scam,loan,hinglish,synthetic
+syn_0322,New arrivals are here! Visit BookNest tоdаy and enjoy up to 40% off.,spam,none,english,synthetic
+syn_0323,Reminder: team stand-up kal 5 baje hai.,safe,none,hinglish,synthetic
+syn_0324,Fr33 delivery on your first order! Code NEW30. Order n0w on StyleHub.,spam,none,english,synthetic
+syn_0325,"Aapke account se Rs 2,999 debit ho rahe hain. Cancel karne ke liye OTP share karein 85835 86505 T&C apply.",scam,otp_phishing,hinglish,synthetic
+syn_0326,Package undelivered due to incomplete address. Uрdаtе within 12 hours: https://offer-verify.xyz/apply Thank you.,scam,delivery,english,synthetic
+syn_0327,"Pitaji ko aaj hospital le jana hai, tu 2 baje free hai kya?",safe,none,hinglish,synthetic
+syn_0328,"Rent Rs 5,000 transfer kar diya hai, confirm kar dena.",safe,none,hinglish,synthetic
+syn_0329,"Dear Customer, Aapke Aadhaar aur PAN link nahi hain, PNB account freeze hoga. Abhi link karein: https://kyc-login.xyz/login Jaldi karein.",scam,kyc,hinglish,synthetic
+syn_0330,"Thanks for the help yesterday, really appreciate it Pooja.",safe,none,english,synthetic
+syn_0331,"941689 is your OTP for transaction of Rs 3,150 at a fuel station. Do not share this OTP with anyone. -Axis Bank",safe,none,english,synthetic
+syn_0332,Free delivery on your first order! Code NEW40. Order now on SpiceGarden.,spam,none,english,synthetic
+syn_0333,BookNest: Flat 20% off on shirts aur jeans. Sirf is weekend. T&C apply.,spam,none,hinglish,synthetic
+syn_0334,"Kal 4 baje cafe me milte hain, late mat hona Ravi.",safe,none,hinglish,synthetic
+syn_0335,411613 is your OTP for transaction of Rs 450 at Amazon. Do not share this OTP with anyone. -SBI,safe,none,english,synthetic
+syn_0336,Diwali sale shuru! Sabhi products par 60% tak ki chhoot. Shop at BookNest.,spam,none,hinglish,synthetic
+syn_0337,Lunch at 5? Let me know if you are free.,safe,none,english,synthetic
+syn_0338,Your appointment with Dr. Sunita is confirmed for 18-Jun at 11 PM. Reply C to cancel.,safe,none,english,synthetic
+syn_0339,Shaadi season offer: jewellery par making charges me 70% ki chhoot. UrbanKart Jewellers.,spam,none,hinglish,synthetic
+syn_0340,U R G E N T: SBI net banking b a n d hone wali hai. K Y C complete karne ke liye https://k y c-r e w a r d.top/ItDr9u par login karein. A a j hi.,scam,kyc,hinglish,synthetic
+syn_0341,"Notice: Sirf Rs 3,500 lagao aur har hafte double karo. Limited seats. WhatsApp 7536929395",scam,investment,hinglish,synthetic
+syn_0342,Important: Bitcoin se ghar baithe lakhon kamaye. Free signup bonus tinyurl.com/kyc-update T&C apply.,scam,investment,hinglish,synthetic
+syn_0343,"URGENT: Aapke SIM ka verification baaki hai, 2 ghante me band ho jayegi. Call karein 82447 39576",scam,impersonation,hinglish,synthetic
+syn_0344,Alert! Aapka loan approve ho gaya hai. Disbursal ke liye insurance charge Rs 2000 bhejein. Call 7682307515 Thank you.,scam,loan,hinglish,synthetic
+syn_0345,PNB: Aapka KYC update due hai. Kripya apni nazdiki branch jaayein ya official app use karein. Kisi ko OTP ya link share na karein.,safe,none,hinglish,synthetic
+syn_0346,"Doctor ka appointment kal 6 baje confirm hai, report saath le aana.",safe,none,hinglish,synthetic
+syn_0347,Your courier is on hold. Pay redelivery fee Rs 30 here: tinyurl.com/login-kyc,scam,delivery,english,synthetic
+syn_0348,"Sunita, meeting 5 baje shift ho gayi hai, conference room B me aa jana.",safe,none,hinglish,synthetic
+syn_0349,Aapka resume shortlist hua hai. Joining ke liye security deposit Rs 1500 bhejein. Call 8737289025 Thank you.,scam,job,hinglish,synthetic
+syn_0350,"Aapke liye special recharge offer: Rs 2,999 me 28 din ka plan. 4bhi recharge karein app se.",spam,none,hinglish,synthetic
+syn_0351,"Congratulations! Aapka mobile number KBC lucky draw me select hua hai. 2,50,000 jeetne ke liye 94556 40544 par call karein.",scam,lottery,hinglish,synthetic
+syn_0352,Diwali sale shuru! Sabhi products par 50% tak ki chhoot. Shop at StyleHub.,spam,none,hinglish,synthetic
+syn_0353,Package undelivered due to incomplete address. Update within 12 houuurs: tinyurl.com/kyc-claim,scam,delivery,english,synthetic
+syn_0354,"Kal 11 baje mall me milte hain, late mat hona Neha.",safe,none,hinglish,synthetic
+syn_0355,"Kal 4 baje cafe me milte hain, late mat hona Priya.",safe,none,hinglish,synthetic
+syn_0356,Reminder: team stand-up kal 7 baje hai.,safe,none,hinglish,synthetic
+syn_0357,Aapka favourite MegaMobiles ab online! Pehle order par 40% cashback. App download karein.,spam,none,hinglish,synthetic
+syn_0358,"Rs 3,150 credited to your A/c XX0379 on 2 Jul via UPI. -HDFC Bank",safe,none,english,synthetic
+syn_0359,Aapka order #4805560 kal tak deliver ho jayega. Track karne ke liye app kholein.,safe,none,hinglish,synthetic
+syn_0360,"Assignment ki last date kal hai, tune submit kiya kya?",safe,none,hinglish,synthetic
+syn_0361,"Congratulations! Aapka mobile number KBC lucky draw me select hua hai. 25,000 jeetne ke liye 8446431143 par call karein. Ignore na karein.",scam,lottery,hinglish,synthetic
+syn_0362,"Aapke Aadhaar aur PAN link nahi hain, SBI account freeze hoga. Abhi link karein: bit.ly/EdFrRg Jaldi karein.",scam,kyc,hinglish,synthetic
+syn_0363,"Amit, meeting 2 baje shift ho gayi hai, conference room B me aa jana.",safe,none,hinglish,synthetic
+syn_0364,"Dear customer, aapke account se Rs 5,000 12/04 ko debit hue hain. Agar ye aapne nahi kiya to bank ki helpline par sampark karein. -ICICI Bank",safe,none,hinglish,synthetic
+syn_0365,Your IRCTC ticket PNR 2412800 is confirmed. Check status at https://www.uidai.gov.in.,safe,none,english,synthetic
+syn_0366,"Dear Customer, Package undelivered due to incomplete address. U-p-d-a-t-e within 12 hours: tinyurl.com/offer-r-e-w-a-r-d",scam,delivery,english,synthetic
+syn_0367,"Dear customer, aapke account se Rs 1,200 18-Jun ko debit hue hain. Agar ye aapne nahi kiya to bank ki helpline par sampark karein. -Kotak Bank",safe,none,hinglish,synthetic
+syn_0368,Admissions open for the 2027 batch. Call 90428 11528 for details.,spam,none,english,synthetic
+syn_0369,Your IRCTC ticket PNR 7154833 is confirmed. Check status at https://www.irctc.co.in.,safe,none,english,synthetic
+syn_0370,Notice: Sirf Rs 499 lagao aur har hafte double karo. Limited seats. WhatsApp 7615588471 Aaj hi.,scam,investment,hinglish,synthetic
+syn_0371,Kya haal hai Pooja? Weekend pe movie chalein?,safe,none,hinglish,synthetic
+syn_0372,Bijli ka bill Rs 450 18-Jun tak bharna hai. Official app se payment karein.,safe,none,hinglish,synthetic
+syn_0373,"Important: Aapka order atka hua hai, confirm karne ke liye OTP share karein aur cutt.ly/7vSGVS par address update karein.",scam,delivery,hinglish,synthetic
+syn_0374,SpiceGarden: Flat 40% off on shirts aur jeans. Sirf is weekend. T&C apply.,spam,none,hinglish,synthetic
+syn_0375,Your package will arrive today between 2 PM and 6 PM. Delivery partner: Karan. Share OTP 224829 only at the door.,safe,none,english,synthetic
+syn_0376,"Bijli ka bill Rs 1,200 01-Dec tak bharna hai. Official app se payment karein.",safe,none,hinglish,synthetic
+syn_0377,"Dear customer, aapke account se Rs 3,150 12/04 ko debit hue hain. Agar ye aapne nahi kiya to bank ki helpline par sampark karein. -Kotak Bank",safe,none,hinglish,synthetic
+syn_0378,URGENT: Aapka resume shortlist hua hai. Joining ke liye security deposit Rs 1500 bhejein. Call 75789 33331,scam,job,hinglish,synthetic
+syn_0379,Lunch at 6? Let me know if you are free.,safe,none,english,synthetic
+syn_0380,"Notice: Like aur subscribe karke paise kamaye. Task complete karo, Rs 300 turant. Telegram: http://hdfc-offer.in Aaj hi.",scam,job,hinglish,synthetic
+syn_0381,U-R-G-E-N-T: ICICI Bаnk net banking b-a-n-d hone wali hai. K-Y-C complete kаrnе ke liye cutt.ly/AdTdlz par l-o-g-i-n karein. Thank you.,scam,kyc,hinglish,synthetic
+syn_0382,New arrivals are here! Visit FitZone today and enjoy up to 30% off.,spam,none,english,synthetic
+syn_0383,Notice: Aapka UPI ріN expire ho gaya hai. Naya ріN set karne ke liye tinyurl.com/rеfund-verіfу par jaayein.,scam,otp_phishing,hinglish,synthetic
+syn_0384,"Paisa GPay kar diya, check kar lena.",safe,none,hinglish,synthetic
+syn_0385,Important: Karan ji aapka Kotak Bank KYYYC pendinnnng hai. Turannnt veriffy karein warna account suspeend. Call 8001826330 Aaj hi.,scam,kyc,hinglish,synthetic
+syn_0386,"Dear Customer, Aapke account se Rs 780 debit ho rahe hain. Cancel karne ke liye O7P share karein 9986241086 T&C apply.",scam,otp_phishing,hinglish,synthetic
+syn_0387,141515 is your OTP to login to HDFC Bank NetBanking. Valid for 10 minutes. Never share your OTP.,safe,none,english,synthetic
+syn_0388,"Dear Customer, Package undelivered due to incomplete address. U p d a t e within 12 h o u r s: tinyurl.com/r e w a r d-offer T&C apply.",scam,delivery,english,synthetic
+syn_0389,"Dear customer, aapke account se Rs 450 01-Dec ko debit hue hain. Agar ye aapne nahi kiya to bank ki helpline par sampark karein. -PNB",safe,none,hinglish,synthetic
+syn_0390,Gym membership par 70% discount. Limited period offer. Visit FreshMart Fitness.,spam,none,hinglish,synthetic
+syn_0391,Your Axis Bank account will be blocked today. Update your KYC immediately: https://offer-update.top/goEmvn,scam,kyc,english,synthetic
+syn_0392,"Dear customer, aapke account se Rs 450 12/04 ko debit hue hain. Agar ye aapne nahi kiya to bank ki helpline par sampark karein. -Axis Bank",safe,none,hinglish,synthetic
+syn_0393,"Dear Customer, Invest Rs 750 today and get Rs 25 lakh in 7 days. Guaranteed returns. Join cutt.ly/R0ueOZ T&C apply.",scam,investment,english,synthetic
+syn_0394,Insurance plan lene par free health check-up. Details ke liye reply YES.,spam,none,hinglish,synthetic
+syn_0395,URGENT: Aapke naam par ek parcel me drugs mile hain. CBI officer se baat karne ke liye abhi call karein 98196 14221 Ignore na karein.,scam,impersonation,hinglish,synthetic
+syn_0396,"Dear Customer, India Post: Aapka package deliver nahi ho paya. Address update karein https://refund-claim.top/TifmrI nahi to wapas bheja jayega. Ignore na karein.",scam,delivery,hinglish,synthetic
+syn_0397,"Dear Customer, R e f u n d of Rs 450 p e n d i n g hai. OTP b a t a y e i n aur p a i s a t u r a n t wapas aayega. Call 6037672499",scam,otp_phishing,hinglish,synthetic
+syn_0398,Gym membership par 50% discount. Limited period offer. Visit BookNest Fitness.,spam,none,hinglish,synthetic
+syn_0399,"Axis Bank customer, aapka KYC expire ho gaya hai. Account aaj raat b4nd ho jayega. 4bh1 upda7e karein: https://update-upd473.xyz/bank 44j hi.",scam,kyc,hinglish,synthetic
+syn_0400,Your IRCTC ticket PNR 2011990 is confirmed. Check status at https://www.uidai.gov.in.,safe,none,english,synthetic
+syn_0401,Gym membership par 30% discount. Limited period offer. Visit MegaMobiles Fitness.,spam,none,hinglish,synthetic
+syn_0402,Admissions open for the 2027 batch. Call 8544219790 for details.,spam,none,english,synthetic
+syn_0403,FreshMart: Flat 50% off on shirts aur jeans. Sirf is weekend. T&C apply.,spam,none,hinglish,synthetic
+syn_0404,"Bijli ka bill Rs 5,000 12/04 tak bharna hai. Official app se payment karein.",safe,none,hinglish,synthetic
+syn_0405,Yaar DBMS ka lecture record kiya tha kya? Mujhse miss ho gaya.,safe,none,hinglish,synthetic
+syn_0406,"Dear Customer, URGENT: Bank of Baroda net banking band hone wali hai. KYC complete karne ke liye https://bank-secure.xyz/claim par login karein. T&C apply.",scam,kyc,hinglish,synthetic
+syn_0407,URGENT: Kotak Bank Support: Card block hone se bachane ke liye aapke phone par aaya OTP is number par bhejein: 8081369154 Jaldi karein.,scam,otp_phishing,hinglish,synthetic
+syn_0408,Your Kotak Bank account will be blocked today. Update your KYC immediately: cutt.ly/auWv1z,scam,kyc,english,synthetic
+syn_0409,New arrivals are here! Visit FitZone tod4y and enjoy up to 20% off.,spam,none,english,synthetic
+syn_0410,Get 40% off on your next purchase at SpiceGarden. Use code SAVE40. Reply STOP to unsubscribe.,spam,none,english,synthetic
+syn_0411,"Dear winner, your number won Rs 1,00,000 in our mega prize. Send details to 7924337211 to receive cash. T&C apply.",scam,lottery,english,synthetic
+syn_0412,"Bijli ka bill Rs 12,500 05/05 tak bharna hai. Official app se payment karein.",safe,none,hinglish,synthetic
+syn_0413,Get 20% off on your next purchase at FitZone. Use code SAVE20. Reply STOP to unsubscribe.,spam,none,english,synthetic
+syn_0414,"Rs 5,000 credited to your A/c XX0381 on 05/05 via UPI. -HDFC Bank",safe,none,english,synthetic
+syn_0415,"URGENT: Refund of Rs 5,000 pending hai. OTP batayein aur paisa turant wapas aayega. Call 7278700129 Ignore na karein.",scam,otp_phishing,hinglish,synthetic
+syn_0416,"Congratulations! Aapka mobile number KBC luсkу draw me select hua hai. 10,000 jeetne ke liye 6737972761 par call karein.",scam,lottery,hinglish,synthetic
+syn_0417,Notice: Aapke naam par ek parcel me drugs mile hain. CBI officer se baat karne ke liye abhii call karein 6413978625,scam,impersonation,hinglish,synthetic
+syn_0418,"Rs 1,200 credited to your A/c XX1108 on 05/05 via UPI. -PNB",safe,none,english,synthetic
+syn_0419,"Aapke liye special recharge offer: Rs 1,200 me 28 din ka plan. Abhi recharge karein app se.",spam,none,hinglish,synthetic
+syn_0420,"SBI Alert: Aapka PAN card update nahi hai, account 24 ghante me block hoga. Click karein bit.ly/NnFRIB Aaj hi.",scam,kyc,hinglish,synthetic
+syn_0421,Insurance plan lene par free health check-up. D.e.t.a.i.l.s ke liye reply YES.,spam,none,hinglish,synthetic
+syn_0422,Naye batch ka admission shuru. 60% scholarship ke liye call karein 8246033365.,spam,none,hinglish,synthetic
+syn_0423,Naye batch ka admission shuru. 70% scholarship ke liye call karein 7420271064.,spam,none,hinglish,synthetic
+syn_0424,886844 is your OTP to login to Bank of Baroda NetBanking. Valid for 10 minutes. Never share your OTP.,safe,none,english,synthetic
+syn_0425,"Pitaji ko aaj hospital le jana hai, tu 10 baje free hai kya?",safe,none,hinglish,synthetic
+syn_0426,"HR: Aapki joining date 05/05 hai, original documents saath laayein.",safe,none,hinglish,synthetic
+syn_0427,"Class cancel ho gayi hai, bus stand me milte hain.",safe,none,hinglish,synthetic
+syn_0428,Alert! Instant loan chahiye? Aadhaar se turаnt 5 lаkh milega. Pehle processing fеe Rs 999 рay karein. http://hdfc-apply.in Ignore na karein.,scam,loan,hinglish,synthetic
+syn_0429,"HR: Aapki joining date 2 Jul hai, original documents saath laayein.",safe,none,hinglish,synthetic
+syn_0430,BookNest Restaurant: Buy 1 Get 1 freе every Tuesday. Reservation ke liye call karein 6554591998.,spam,none,hinglish,synthetic
+syn_0431,"WhatsApp lucky draw: Aapne Rs 50,000 jeeete hain. Processing feeeee Rs 500 bhejeiin aur pppaise paayein. https://apply-secure.top/ohdmM0",scam,lottery,hinglish,synthetic
+syn_0432,Cricket match ka score kya hai? Mujhe network nahi mil raha.,safe,none,hinglish,synthetic
+syn_0433,"Thanks for the help yesterday, really appreciate it Meera.",safe,none,english,synthetic
+syn_0434,Your appointment with Dr. Neha is confirmed for 30/11 at 6 PM. Reply C to cancel.,safe,none,english,synthetic
+syn_0435,Package undelivered due to incomplete address. Update within 12 hours: https://bank-secure.xyz/refund Thank you.,scam,delivery,english,synthetic
+syn_0436,Kya haal hai Sandeep? Weekend pe movie chalein?,safe,none,hinglish,synthetic
+syn_0437,"Dear Customer, You have woon Rs 1,00,000 in the LLLucky Draw! Claaim now: tinyurl.com/verify-offer Act now.",scam,lottery,english,synthetic
+syn_0438,"Dear Customer, PNB Support: Card block hone se bachane ke liye aapke phone par aaya оTP is number par bhеjein: 9503550769 T&C apply.",scam,otp_phishing,hinglish,synthetic
+syn_0439,Your IRCTC ticket PNR 1147869 is confirmed. Check status at https://www.bescom.co.in.,safe,none,english,synthetic
+syn_0440,"Alert! Aapka order atka hua hai, confirm karne ke liye O-T-P s-h-a-r-e karein aur cutt.ly/aYV2Fy par address u-p-d-a-t-e karein. Jaldi karein.",scam,delivery,hinglish,synthetic
+syn_0441,UrbanKart Restaurant: Buy 1 Get 1 free every Tuesday. Reservation ke liye call karein 7062560952.,spam,none,hinglish,synthetic
+syn_0442,Aapka resume shortlist hua hai. Joining ke liye security deposit Rs 1500 b h e j e i n. Call 9843738171,scam,job,hinglish,synthetic
+syn_0443,"Dear customer, aapke account se Rs 1,200 30/11 ko debit hue hain. Agar ye aapne nahi kiya to bank ki helpline par sampark karein. -Kotak Bank",safe,none,hinglish,synthetic
+syn_0444,"Rent Rs 450 transfer kar diya hai, confirm kar dena.",safe,none,hinglish,synthetic
+syn_0445,Your appointment with Dr. Karan is confirmed for kal at 2 PM. Reply C to cancel.,safe,none,english,synthetic
+syn_0446,"Thanks for the help yesterday, really appreciate it Amit.",safe,none,english,synthetic
+syn_0447,Congratulations! Aapka mobile number KBC lucky draw me select hua hai. 5 lakh jeetne ke liye 96083 40057 par call karein.,scam,lottery,hinglish,synthetic
+syn_0448,Naye batch ka admission shuru. 70% scholarship ke liye call karein 6185304872.,spam,none,hinglish,synthetic
+syn_0449,Admissions open for the 2027 batch. Call 7501424119 for d.e.t.a.i.l.s.,spam,none,english,synthetic
+syn_0450,Get 50% off on your next purchase at UrbanKart. Use code SAVE50. Reply STOP to unsubscribe.,spam,none,english,synthetic
+syn_0451,"Bijli ka bill maine bhar diya, receipt WhatsApp kar raha hoon.",safe,none,hinglish,synthetic
+syn_0452,"Aapke liye special recharge offer: Rs 12,500 me 28 din ka plan. Abhi recharge karein app se.",spam,none,hinglish,synthetic
+syn_0453,Gym membership par 70% discount. Limited period offer. Visit BookNest Fitness.,spam,none,hinglish,synthetic
+syn_0454,"Electricity department: Aapka meter update nahi hai, supply band hogi. Update karein https://claim-bank.top/dnIPx7",scam,utility,hinglish,synthetic
+syn_0455,"Your SBI credit card statement of Rs 12,500 is generated. Due date 01-Dec. Pay via the official app.",safe,none,english,synthetic
+syn_0456,"Dear Customer, Electricity department: Aapka meter update nahi hai, supply band hogi. Update karein https://offer-reward.xyz/offer Ignore na karein.",scam,utility,hinglish,synthetic
+syn_0457,"Amit, meeting 10 baje shift ho gayi hai, conference room B me aa jana.",safe,none,hinglish,synthetic
+syn_0458,"Bhai physics ke notes bhej de, kal exam hai.",safe,none,hinglish,synthetic
+syn_0459,"Aapki EMI Rs 2,999 12/04 ko deduct hogi. Kripya account me balance rakhein. -Canara Bank",safe,none,hinglish,synthetic
+syn_0460,Kya haal hai Vikram? Weekend pe movie chalein?,safe,none,hinglish,synthetic
+syn_0461,"Dear Customer, Your courier is on hold. Pay redelivery fee Rs 30 here: bit.ly/07G4AO Thank you.",scam,delivery,english,synthetic
+syn_0462,Your IRCTC ticket PNR 6214714 is confirmed. Check status at https://www.irctc.co.in.,safe,none,english,synthetic
+syn_0463,"Showroom me naye phones aaye hain, exchange offer ke saath. Visit FitZone aaj hi.",spam,none,hinglish,synthetic
+syn_0464,SpiceGarden Restaurant: Buy 1 Get 1 free every Tuesday. Reservation ke liye call karein 7565270265.,spam,none,hinglish,synthetic
+syn_0465,Your IRCTC ticket PNR 8447770 is confirmed. Check status at https://www.sbi.co.in.,safe,none,english,synthetic
+syn_0466,"Kal 7 baje library me milte hain, late mat hona Sunita.",safe,none,hinglish,synthetic
+syn_0467,"Alert! Dear customer, aapke credit card reward points aaj expire honge. Redeem karne ke liye http://sbi-offer.in kholein aur card details daalein.",scam,otp_phishing,hinglish,synthetic
+syn_0468,"Notice: Like aur subscribe karke paise kamaye. Task complete karo, Rs 3,500 turant. Telegram: tinyurl.com/offer-verify",scam,job,hinglish,synthetic
+syn_0469,Gym membership par 60% discount. Limited period offer. Visit BookNest Fitness.,spam,none,hinglish,synthetic
+syn_0470,Can you send me the slides before the meeting at 3?,safe,none,english,synthetic
+syn_0471,Naye batch ka admission shuru. 50% scholarship ke liye call karein 97553 06313.,spam,none,hinglish,synthetic
+syn_0472,Admissions open for the 2027 batch. Call 6590171420 for details.,spam,none,english,synthetic
+syn_0473,New arrivals are here! Visit MegaMobiles today and enjoy up to 30% off.,spam,none,english,synthetic
+syn_0474,"Dear Customer, Ghar baithe kamao Rs 499 har din! Part time job, koi experience nahi chahiye. WhatsApp karein 7919232752 Jaldi karein.",scam,job,hinglish,synthetic
+syn_0475,"Aapki EMI Rs 3,150 01-Dec ko deduct hogi. Kripya account me balance rakhein. -Axis Bank",safe,none,hinglish,synthetic
+syn_0476,Rs 450 credited to your A/c XX5303 on kal via UPI. -PNB,safe,none,english,synthetic
+syn_0477,"Important: Aapke account se Rs 1,200 debit ho rahe hain. Cancel karne ke liye OTP share karein 9899161728",scam,otp_phishing,hinglish,synthetic
+syn_0478,"Hiring! Data entry job, salary 25 lakh/month. Pehle registration fee deni hogi. Contact 88774 00000",scam,job,hinglish,synthetic
+syn_0479,"Doctor ka appointment kal 4 baje confirm hai, report saath le aana.",safe,none,hinglish,synthetic
+syn_0480,Can you send me the slides before the meeting at 4?,safe,none,english,synthetic
+syn_0481,Reminder: team stand-up kal 2 baje hai.,safe,none,hinglish,synthetic
+syn_0482,Sirf Rs 499 lagao aur har hafte double karo. Limited seats. WhatsApp 86867 01997 Thank you.,scam,investment,hinglish,synthetic
+syn_0483,Your PNB credit card statement of Rs 450 is generated. Due date 05/05. Pay via the official app.,safe,none,english,synthetic
+syn_0484,"Your personal l-o-a-n of Rs 50,000 is approved. Pay Rs 1500 file charge to receive funds. cutt.ly/3g9UFC",scam,loan,english,synthetic
+syn_0485,TechBazaar: Flat 70% off on shirts aur jeans. Sirf is weekend. T&C apply.,spam,none,hinglish,synthetic
+syn_0486,"Rahul, meeting 10 baje shift ho gayi hai, conference room B me aa jana.",safe,none,hinglish,synthetic
+syn_0487,"Badhai ho! Aapne Rs 10,000 ka іnam jeeta hai. Claim karne ke liye https://uрdаtе-apply.top/7UuXUG par click karein.",scam,lottery,hinglish,synthetic
+syn_0488,Free delivery on your first order! Code NEW20. Order now on FitZone.,spam,none,english,synthetic
+syn_0489,URGENT: Sandeep ji aapka SBI KYC pending hai. Turant verify karein warna account suspend. Call 7995289078 Ignore na karein.,scam,kyc,hinglish,synthetic
+syn_0490,"URGGENT: SBI Alert: Aapka PPAN card upddddate nahi hai, account 24 ghante me block hoga. Click karein bit.ly/ZSlB5e Thank you.",scam,kyc,hinglish,synthetic
+syn_0491,New arrivals are here! Visit TechBazaar today and enjoy up to 20% off.,spam,none,english,synthetic
+syn_0492,ICICI Bank: Aapka KYC update due hai. Kripya apni nazdiki branch jaayein ya official app use karein. Kisi ko OTP ya link share na karein.,safe,none,hinglish,synthetic
+syn_0493,"Axis Bank reminder: kabhi bhi OTP, PIN ya CVV kisi ke saath share na karein. Bank aapse ye kabhi nahi maangta.",safe,none,hinglish,synthetic
+syn_0494,"Sunday ko Rahul ki shaadi hai, gift le liya kya?",safe,none,hinglish,synthetic
+syn_0495,Aapka loooan approve ho gaya hai. Disbursal ke liye insurance charge Rs 2000 bhejjjjein. Call 6304145210 Aaaaj hi.,scam,loan,hinglish,synthetic
+syn_0496,Pre-approved lo4n Rs 25 l4kh bina documents ke! Sirf 5 minute me paisa account me. Apply: https://r3fund-upd473.top/Vmqb1M,scam,loan,hinglish,synthetic
+syn_0497,Lunch at 2? Let me know if you are free.,safe,none,english,synthetic
+syn_0498,"Running late, will reach in 15 minutes.",safe,none,english,synthetic
+syn_0499,714759 is your OTP to login to Kotak Bank NetBanking. Valid for 10 minutes. Never share your OTP.,safe,none,english,synthetic
+syn_0500,Package undelivered due to incomplete address. Update within 12 hours: bit.ly/pRhcYu Act now.,scam,delivery,english,synthetic
+syn_0501,"Dear Canara Bank user, your PAN is not linked. Account suspended in 24 hours. Verify now https://kyc-refund.top/XlMaXZ Thank you.",scam,kyc,english,synthetic
+syn_0502,Gym membership par 70% discount. Limited period offer. Visit StyleHub Fitness.,spam,none,hinglish,synthetic
+syn_0503,URGENT: TRAI notice: aapke number se illegal activity hui hai. Police case se bachne ke liye 9508115307 par sampark karein.,scam,impersonation,hinglish,synthetic
+syn_0504,"Dear Customer, Bijli vibhag: Pichle bill ka bhugtan nahi hua. Aaj hi 7762020274 par contact karein varna connection kat diya jayega. Jaldi karein.",scam,utility,hinglish,synthetic
+syn_0505,Get 40% off on your n e x t purchase at SpiceGarden. Use code S A V E40. Reply STOP to unsubscribe.,spam,none,english,synthetic
+syn_0506,Shaadi season offer: j e w e l l e r y par making charges me 50% ki chhoot. F r e s h M a r t Jewellers.,spam,none,hinglish,synthetic
+syn_0507,Naye batch ka admission shuru. 50% scholarship ke liye call karein 80523 09717.,spam,none,hinglish,synthetic
+syn_0508,"Dear Customer, Aapka HDFC Bank account verify karna baaki hai. 2 g_h_a_n_t_e me u_p_d_a_t_e nahi kiya to khata b_a_n_d ho jayega. https://k_y_c-l_o_g_i_n.xyz/v_e_r_i_f_y T&C apply.",scam,kyc,hinglish,synthetic
+syn_0509,Guaranteed 3x returns in 30 din! Crypto trading group join karein: https://refund-offer.top/6tjGVw Ignore na karein.,scam,investment,hinglish,synthetic
+syn_0510,Aapki EMI Rs 780 05/05 ko deduct hogi. Kripya account me balance rakhein. -ICICI Bank,safe,none,hinglish,synthetic
+syn_0511,U.R.G.E.N.T: Bitcoin se ghar baithe lakhon kamaye. F.r.e.e signup b0nus http://hdfc-secure.in Thank you.,scam,investment,hinglish,synthetic
+syn_0512,Alert! Aapka loan approve ho gaya hai. Disbursal ke liye insurance charge Rs 2000 bhejein. Call 81525 30278,scam,loan,hinglish,synthetic
+syn_0513,"Electricity department: Aapka meter update nahi hai, supply band hogi. Update karein https://claim-offer.xyz/refund",scam,utility,hinglish,synthetic
+syn_0514,"Dear customer, aapke account se Rs 780 kal ko debit hue hain. Agar ye aapne nahi kiya to bank ki helpline par sampark karein. -ICICI Bank",safe,none,hinglish,synthetic
+syn_0515,Your IRCTC ticket PNR 7458521 is confirmed. Check status at https://www.uidai.gov.in.,safe,none,english,synthetic
+syn_0516,"Project ka PPT ready hai, mail kar diya hai dekh lena.",safe,none,hinglish,synthetic
+syn_0517,"Sunday ko Meera ki shaadi hai, gift le liya kya?",safe,none,hinglish,synthetic
+syn_0518,"Kal 10 baje bus stand me milte hain, late mat hona Pooja.",safe,none,hinglish,synthetic
+syn_0519,Alert! India Post: Aapka package deliver nahi ho paya. Address updatе karein tinyurl.com/rеfund-lоgіn nahi to wapas bheja jayega. Ignore na karein.,scam,delivery,hinglish,synthetic
+syn_0520,Aapka Axis Bank account verify karna baaki hai. 2 ghante me update nahi kiya to khata band ho jayega. tinyurl.com/login-refund,scam,kyc,hinglish,synthetic
+syn_0521,Happy birthday Vikram! Party kab de raha hai?,safe,none,hinglish,synthetic
+syn_0522,"Important: Aapke SIM ka verification baaki hai, 2 g h a n t e me band ho jayegi. Call karein 9087173455 J a l d i karein.",scam,impersonation,hinglish,synthetic
+syn_0523,"212845 is your OTP for transaction of Rs 1,200 at Amazon. Do not share this OTP with anyone. -Axis Bank",safe,none,english,synthetic
+syn_0524,"Office se nikal gaya hoon, 20 min me pahunchta hoon.",safe,none,hinglish,synthetic
+syn_0525,New arrivals are here! Visit FreshMart today and enjoy up to 70% off.,spam,none,english,synthetic
+syn_0526,"Alert! Bank of Baroda customer, aapka K.Y.C e.x.p.i.r.e ho gaya hai. Account a.a.j raat b.a.n.d ho jayega. A.b.h.i update karein: https://bank-c.l.a.i.m.xyz/secure J.a.l.d.i karein.",scam,kyc,hinglish,synthetic
+syn_0527,Join our free webinar on digital marketing this Saturday. Register at FitZone Academy.,spam,none,english,synthetic
+syn_0528,FitZone: Flat 20% off on shirts aur jeans. Sirf is weekend. T&C apply.,spam,none,hinglish,synthetic
+syn_0529,Happy birthday Pooja! Party kab de raha hai?,safe,none,hinglish,synthetic
+syn_0530,Notice: Pre-approved loan Rs 25 lakh bina documents ke! Sirf 5 minute me paisa account me. Apply: http://icici-refund.in Ignore na karein.,scam,loan,hinglish,synthetic
+syn_0531,Your electricity bill of Rs 780 is due on 12/04. Pay on the official portal https://www.uidai.gov.in or the app.,safe,none,english,synthetic
+syn_0532,217620 is your OTP for transaction of Rs 780 at Amazon. Do not share this OTP with anyone. -SBI,safe,none,english,synthetic
+syn_0533,"Dear Customer, Dear winner, your number won Rs 10,000 in our mega prize. Send details to 6846493665 to receive cash. T&C apply.",scam,lottery,english,synthetic
+syn_0534,"Dear Customer, Your gas connection will be disconnected today. Pay the pending bill via https://kyc-kyc.top/xtQTOR",scam,utility,english,synthetic
+syn_0535,URGENT: ICICI Bank net banking band hone wali hai. KYC complete karne ke liye https://verify-kyc.top/Q5TY4M par login karein. Ignore na karein.,scam,kyc,hinglish,synthetic
+syn_0536,"Ravi, meeting 3 baje shift ho gayi hai, conference room B me aa jana.",safe,none,hinglish,synthetic
+syn_0537,"Notice: Ghar baithe kamao Rs 750 har din! Part time job, koi experience nahi chahiye. WhatsApp karein 9307212061",scam,job,hinglish,synthetic
+syn_0538,India Post: Aapka package deliver nahi ho paya. Address update karein https://offer-apply.xyz/verify nahi to wapas bheja jayega.,scam,delivery,hinglish,synthetic
+syn_0539,"Thanks for the help yesterday, really appreciate it Karan.",safe,none,english,synthetic
+syn_0540,Join our frеe webinar on digital marketing this Saturday. Rеgistеr at MegaMobiles Academy.,spam,none,english,synthetic
+syn_0541,"Dear Customer, Package undelivered due to incomplete address. Update within 12 h o u r s: bit.ly/3P5IGj",scam,delivery,english,synthetic
+syn_0542,"Axis Bank customer, aapka KYC expire ho gaya hai. Account aaj raat band ho jayega. Abhi update karein: http://icici-login.in Jaldi karein.",scam,kyc,hinglish,synthetic
+syn_0543,"Bank of Baroda reminder: kabhi bhi OTP, PIN ya CVV kisi ke saath share na karein. Bank aapse ye kabhi nahi maangta.",safe,none,hinglish,synthetic
+syn_0544,"Notice: Canara Bank Alerrt: Aapka PPPAN card uрdаtе nahi hai, account 24 ghante me blocck hoga. Cliiick karein tinyurl.com/claaaaim-claaim",scam,kyc,hinglish,synthetic
+syn_0545,Internship ke liye selected students ki list notice board par lagayi gayi hai.,safe,none,hinglish,synthetic
+syn_0546,URGENT: TRAI notice: aapke number se illegal activity hui hai. Police case se bachne ke liye 7090153608 par sampark karein. Aaj hi.,scam,impersonation,hinglish,synthetic
+syn_0547,"Rs 12,500 credited to your A/c XX5622 on 2 Jul via UPI. -Canara Bank",safe,none,english,synthetic
+syn_0548,Gym membership par 60% discount. Limited period offer. Visit SpiceGarden Fitness.,spam,none,hinglish,synthetic
+syn_0549,Aapka favourite MegaMobiles ab online! Pehle order par 20% cashback. App download karein.,spam,none,hinglish,synthetic
+syn_0550,"Notice: Ghar baithe kamao Rs 3,500 har din! Part time job, koi experience nahi chahiye. WhatsApp karein 89067 81851 Jaldi karein.",scam,job,hinglish,synthetic
+syn_0551,"Dear Customer, Canara Bank Support: Card block hone se bachane ke liye aapke phone par aaya OTP is number par bhejein: 8619391525 T&C apply.",scam,otp_phishing,hinglish,synthetic
+syn_0552,Your electricity bill of Rs 780 is due on 05/05. Pay on the official portal https://www.uidai.gov.in or the app.,safe,none,english,synthetic
+syn_0553,New arrivals are here! Visit StyleHub today and enjoy up to 30% off.,spam,none,english,synthetic
+syn_0554,"Running late, will reach in 10 minutes.",safe,none,english,synthetic
+syn_0555,"Rs 5,000 credited to your A/c XX8743 on 12/04 via UPI. -Canara Bank",safe,none,english,synthetic
+syn_0556,Aapka favourite SpiceGarden ab online! Pehle order par 30% cashback. App download karein.,spam,none,hinglish,synthetic
+syn_0557,FreshMart: Flat 40% off on shirts aur jeans. Sirf is weekend. T&C apply.,spam,none,hinglish,synthetic
+syn_0558,Happy birthday Sunita! Party kab de raha hai?,safe,none,hinglish,synthetic
+syn_0559,Happy birthday Neha! Party kab de raha hai?,safe,none,hinglish,synthetic
+syn_0560,Insurance plan lene par f-r-e-e health check-up. Details ke liye reply YES.,spam,none,hinglish,synthetic
+syn_0561,ALERT: Part time job offer: earn Rs 750 daily by rating products. Pay Rs 200 to activate account. https://login-update.top/bOY1xH Thank you.,scam,job,english,synthetic
+syn_0562,Your gas connection will be disconnected today. Pay the pending bill via tinyurl.com/verify-bank Thank you.,scam,utility,english,synthetic
+syn_0563,"Rs 12,500 credited to your A/c XX7952 on 18-Jun via UPI. -HDFC Bank",safe,none,english,synthetic
+syn_0564,"Dear Customer, Aapka parcel customs me ruka hai. Delivery ke liye Rs 49 pay karein: https://bank-verify.top/OtiiRT T&C apply.",scam,delivery,hinglish,synthetic
+syn_0565,"Rs 5,000 debited from A/c XX1459 on 30/11. Avl bal Rs 8,420. If not you, call the number on your card. -Bank of Baroda",safe,none,english,synthetic
+syn_0566,"Your electricity bill of Rs 2,999 is due on 18-Jun. Pay on the official portal https://www.sbi.co.in or the app.",safe,none,english,synthetic
+syn_0567,"Rahul, meeting 6 baje shift ho gayi hai, conference room B me aa jana.",safe,none,hinglish,synthetic
+syn_0568,Your gas connection will be disconnected 70day. P4y the рendіng bill via cutt.ly/fwz2DN,scam,utility,english,synthetic
+syn_0569,Gym membership par 20% discount. Limited period offer. Visit FreshMart Fitness.,spam,none,hinglish,synthetic
+syn_0570,Gym membership par 60% discount. Limited period offer. Visit TechBazaar Fitness.,spam,none,hinglish,synthetic
+syn_0571,"Important: Electricity department: Aapka meter update nahi hai, supply band hogi. Update karein tinyurl.com/claim-login",scam,utility,hinglish,synthetic
+syn_0572,Aapka loan approve ho gaya hai. Disbursal ke liye insurance charge Rs 2000 bhejein. Call 8388696052 Jaldi karein.,scam,loan,hinglish,synthetic
+syn_0573,Notice: Bitcoin se ghar baithe lakhon kamaye. Free signup bonus bit.ly/El4eCz Aaj hi.,scam,investment,hinglish,synthetic
+syn_0574,Aapka UPI ріN ехріre ho gaya hai. Naya PіN set karne ke liye http://axis-k.y.c.in par jaayein.,scam,otp_phishing,hinglish,synthetic
+syn_0575,Diwali sale shuru! Sabhi products par 30% tak ki chhoot. Shop at TechBazaar.,spam,none,hinglish,synthetic
+syn_0576,URGENT: Badhai ho! Aapne Rs 25 lakh ka inam jeeta hai. Claim karne ke liye https://reward-claim.xyz/kyc par click karein.,scam,lottery,hinglish,synthetic
+syn_0577,Lunch at 12? Let me know if you are free.,safe,none,english,synthetic
+syn_0578,Aapka Canara Bank account verify karna baaki hai. 2 ghante me update nahi kiya to khata band ho jayega. tinyurl.com/bank-verify,scam,kyc,hinglish,synthetic
+syn_0579,Aapka favourite SpiceGarden ab online! Pehle order par 40% cashback. App download karein.,spam,none,hinglish,synthetic
+syn_0580,"AAAALERT: Part time job offer: earrn Rs 3,500 daily by rating products. Paaay Rs 200 to aсtіvatе account. tinyurl.com/bank-rrеfund T&C apply.",scam,job,english,synthetic
+syn_0581,"Rs 12,500 credited to your A/c XX7322 on 18-Jun via UPI. -Bank of Baroda",safe,none,english,synthetic
+syn_0582,"Maa ne bola ghar jaldi aana, dinner ready hai.",safe,none,hinglish,synthetic
+syn_0583,"Doctor ka appointment kal 11 baje confirm hai, report saath le aana.",safe,none,hinglish,synthetic
+syn_0584,"Notice: Ghar baithe kamao Rs 300 har din! Part time job, koi experience nahi chahiye. WhatsApp karein 73847 02496",scam,job,hinglish,synthetic
+syn_0585,"Dear Customer, Bitcoin se ghar baithe lakhon kamaye. Free signup bonus https://refund-reward.xyz/offer Jaldi karein.",scam,investment,hinglish,synthetic
+syn_0586,"Exam hall ticket ab portal par available hai, download kar lein.",safe,none,hinglish,synthetic
+syn_0587,"Class cancel ho gayi hai, canteen me milte hain.",safe,none,hinglish,synthetic
+syn_0588,Admissions open for the 2027 batch. Call 8448566423 for details.,spam,none,english,synthetic
+syn_0589,"Your electricity bill of Rs 3,150 is due on 18-Jun. Pay on the official portal https://www.sbi.co.in or the app.",safe,none,english,synthetic
+syn_0590,"084417 is your OTP for transaction of Rs 3,150 at a grocery store. Do not share this OTP with anyone. -Canara Bank",safe,none,english,synthetic
+syn_0591,"Train 45 minute late hai, station pe wait mat karna.",safe,none,hinglish,synthetic
+syn_0592,Notice: Guаrаntеed 3x returns in 30 din! Crypto trading group join karein: http://icici-refund.in Aаj hi.,scam,investment,hinglish,synthetic
+syn_0593,Naye batch ka admission shuru. 70% scholarship ke liye call karein 70875 77355.,spam,none,hinglish,synthetic
+syn_0594,Notice: Aapke naam par ek parcel me drugs mile hain. CBI officer se baat karne ke liye abhi call karein 7522886423 T&C apply.,scam,impersonation,hinglish,synthetic
+syn_0595,Your appointment with Dr. Meera is confirmed for 18-Jun at 11 PM. Reply C to cancel.,safe,none,english,synthetic
+syn_0596,"Dear customer, aapke account se Rs 2,999 18-Jun ko debit hue hain. Agar ye aapne nahi kiya to bank ki helpline par sampark karein. -ICICI Bank",safe,none,hinglish,synthetic
+syn_0597,"Rs 3,150 debited from A/c XX4753 on 30/11. Avl bal Rs 6,775. If not you, call the number on your card. -Kotak Bank",safe,none,english,synthetic
+syn_0598,"Dear Customer, Your gas connection will be di5conn3c73d todау. рау the реndіng bill via https://сlaіm-uрdаte.xyz/kуc Thank you.",scam,utility,english,synthetic
+syn_0599,Alert! Bitcoin se ghar baithe lakhon kamaye. Free signup bonus http://icici-apply.in,scam,investment,hinglish,synthetic
