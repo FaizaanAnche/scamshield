@@ -1,0 +1,70 @@
+{
+  "name": "svm_linear",
+  "display": "SVM linear kernel",
+  "calibrated": true,
+  "best_params": "{'clf__C': 5}",
+  "cv_macro_f1": 0.958817773687441,
+  "test_metrics": [
+    {
+      "slice": "all",
+      "n": 1418,
+      "accuracy": 0.9844851904090268,
+      "macro_f1": 0.9730593725025135,
+      "macro_precision": 0.9698554421768707,
+      "macro_recall": 0.9763654367312903,
+      "pr_auc": 0.9911045335964666
+    },
+    {
+      "slice": "public_english",
+      "n": 1031,
+      "accuracy": 0.9864209505334627,
+      "macro_f1": 0.968354818907305,
+      "macro_precision": 0.9748772984315539,
+      "macro_recall": 0.9620752007198228,
+      "pr_auc": 0.9880961973074922
+    },
+    {
+      "slice": "hf_train",
+      "n": 124,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "pr_auc": 0.9999999999999998
+    },
+    {
+      "slice": "hf_test",
+      "n": 143,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "pr_auc": 1.0
+    },
+    {
+      "slice": "custom",
+      "n": 120,
+      "accuracy": 0.9333333333333333,
+      "macro_f1": 0.9280303030303031,
+      "macro_precision": 0.9259259259259259,
+      "macro_recall": 0.9444444444444445,
+      "pr_auc": 0.9903111000605916
+    },
+    {
+      "slice": "hinglish",
+      "n": 351,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "pr_auc": 1.0
+    }
+  ],
+  "n_train": 5085,
+  "n_test": 1418,
+  "uses_synthetic_data": true,
+  "uses_collected_data": false,
+  "uses_hf_data": true,
+  "n_collected_test": 0,
+  "n_hf_test": 143
+}

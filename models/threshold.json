@@ -1,0 +1,6 @@
+{
+  "threshold": 0.7,
+  "fp_cost": 5.0,
+  "fn_cost": 1.0,
+  "selected_on": "out-of-fold predictions of the training set"
+}
