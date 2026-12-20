@@ -106,21 +106,24 @@ def part_b_benchmark(train, test, names, quick):
             "test_macro_f1_public": by.loc["public_english", "macro_f1"] if "public_english" in by.index else np.nan,
             "test_macro_f1_custom": by.loc["custom", "macro_f1"] if "custom" in by.index else np.nan,
             "test_macro_f1_hinglish": by.loc["hinglish", "macro_f1"] if "hinglish" in by.index else np.nan,
+            "test_macro_f1_hf": by.loc["hf", "macro_f1"] if "hf" in by.index else np.nan,
+            "test_macro_f1_collected": by.loc["collected", "macro_f1"] if "collected" in by.index else np.nan,
             "test_pr_auc_custom": by.loc["custom", "pr_auc"] if "custom" in by.index else np.nan,
             "seconds": time.time() - t0,
         }
         rows.append(row)
         print(f"{name:18s} cv={row['cv_macro_f1']:.3f}+-{row['cv_std']:.3f}  test_all={row['test_macro_f1_all']:.3f}  "
-              f"public={row['test_macro_f1_public']:.3f}  custom={row['test_macro_f1_custom']:.3f}  ({row['seconds']:.0f}s)")
+              f"public={row['test_macro_f1_public']:.3f}  custom={row['test_macro_f1_custom']:.3f}  hf={row['test_macro_f1_hf']:.3f}  "
+              f"collected={row['test_macro_f1_collected']:.3f}  ({row['seconds']:.0f}s)")
     res = pd.DataFrame(rows).sort_values("cv_macro_f1", ascending=False).reset_index(drop=True)
     res.to_csv(C.REPORTS_DIR / "benchmark.csv", index=False)
     md = ["# Classical model benchmark", "",
           f"Train n={len(train)}, test n={len(test)}. CV = {n_splits}-fold group-aware stratified. "
           "Models are ranked by CV macro-F1 (never by test score).", "",
           df_to_markdown(res.drop(columns=["key"]))]
-    if not C.COLLECTED_FILE.exists():
-        md += ["", "> **Warning:** the Hinglish side of this data is the synthetic starter set. "
-               "Do not quote these numbers as project results."]
+    if not (test.source == "collected").any():
+        md += ["", "> **Warning:** the test set contains none of your own collected messages. "
+               "Do not quote these numbers as final project results."]
     (C.REPORTS_DIR / "benchmark.md").write_text("\n".join(md), encoding="utf-8")
     return res
 

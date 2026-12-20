@@ -71,6 +71,25 @@ transformer runs one pass per word, so keep the messages short or switch it off 
 3. Re-run from step 1. Once real data is included, the "synthetic" warnings disappear from the reports.
 4. Judge the model on the `custom` / `hinglish` slices, not on the easy public English set.
 
+## 4b. Using the Hugging Face scam dataset (optional)
+Dataset: `chinna887/Indian_Cyber_Scam_PhoneCall_Hinglish_Dataset` (a duplicate of `ysangam/Indian_Cyber_Scam_PhoneCall_Hinglish_Dataset`,
+Apache-2.0, about 10,000 rows, labels Scam / Non-Scam, channels SMS / Call / WhatsApp / Telegram / Email). Credit the original author.
+```bash
+pip install datasets
+python scripts/01b_import_hf_dataset.py            # downloads, PROFILES the data, converts it (read the printed profile!)
+python scripts/01_prepare_data.py --use-hf --holdout-sources collected
+```
+- By default only SMS, WhatsApp and Telegram rows are used (`--hf-channels SMS WhatsApp Telegram`); call transcripts are a different, longer task.
+- It has only two labels (no spam class, no scam type). `spam` still comes from UCI; the scam-type model needs the synthetic starter set or your own `scam_type` labels, so keep the synthetic set unless you add typed real data (use `--no-synthetic` to drop it).
+- `--holdout-sources collected` puts all your own messages in the test set only (and removes near-duplicates of them from training). That is the honest evaluation: judge the model on the `collected` slice of `reports/final_report.md`.
+- Then continue with steps 2-8 as usual.
+
+## 4c. Running the trained model on another computer (e.g. the laptop)
+1. On the PC, note the library versions: `pip show scikit-learn | findstr Version` (saved sklearn models must be loaded with the same scikit-learn version, and the same Python 3.12).
+2. Copy these to the laptop: `app/`, `scamshield/`, `models/`, `requirements.txt` (not `data/`, `.venv` or `reports/`). `models/` must contain `best_model.joblib` and, if you trained them, `scam_type.joblib`, `threshold.json` and the `transformer/` folder.
+3. On the laptop: create a venv with the same Python version and install the same scikit-learn version, e.g. `pip install pandas numpy scipy scikit-learn==<version> joblib streamlit` (add `torch transformers` only if you use the transformer).
+4. From the copied project folder: `streamlit run app/streamlit_app.py`.
+
 ## 5. How this maps to the plan
 | Plan objective | Where |
 |---|---|

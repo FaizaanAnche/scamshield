@@ -99,7 +99,7 @@ def main():
 
     # --- confusion matrices
     for name, mask in D.slice_masks(test).items():
-        if name not in ("all", "custom") or mask.sum() == 0:
+        if name not in ("all", "hf", "custom", "collected") or mask.sum() == 0:
             continue
         fig, ax = plt.subplots(figsize=(4.2, 3.8))
         ConfusionMatrixDisplay.from_predictions(test.label[mask], pred[mask], labels=C.CLASSES, ax=ax, colorbar=False)
@@ -122,13 +122,17 @@ def main():
 
     overall = X.unsafe_metrics(test.label.values, pu, thr)
     lines = ["# ScamShield: final evaluation report", ""]
-    if meta.get("uses_synthetic_data") and not meta.get("uses_collected_data"):
-        lines += ["> **WARNING: these results use the SYNTHETIC starter dataset for the Hinglish side. "
-                  "They only prove the pipeline works. Add real collected messages before quoting any number.**", ""]
+    if meta.get("uses_synthetic_data"):
+        lines += ["> **WARNING: the SYNTHETIC starter set was used in training/testing. Its scores only prove the pipeline works.**", ""]
+    if meta.get("uses_hf_data"):
+        lines += ["> Trained partly on the third-party Hugging Face dataset `Indian_Cyber_Scam_PhoneCall_Hinglish_Dataset` "
+                  "(Apache-2.0, original author ysangam). Its provenance is unverified, so the `hf` slice may be optimistic.", ""]
+    if not meta.get("n_collected_test"):
+        lines += ["> **No self-collected messages in the test set.** Add some (and use `--holdout-sources collected`) before quoting results.", ""]
     lines += [f"Selected model: **{meta['display']}** (CV macro-F1 {meta['cv_macro_f1']:.3f}, calibrated={meta['calibrated']}).  ",
               f"Train n={len(train)}, test n={len(test)}.", "",
               "## Metrics per slice (3-class verdict)", "", df_to_markdown(by), "",
-              "Always judge the model on the `custom` / `hinglish` slices: the public English set is easy.", "",
+              "Judge the model on the `collected` (your own real messages), `hf` and `hinglish` slices; the public English set is easy.", "",
               "## Per-class report (all test data)", "", "```", classification_report(test.label, pred, labels=C.CLASSES, zero_division=0), "```", "",
               "## Calibration", "", "\n".join(f"- {k}: {v:.3f}" for k, v in calib.items()), "",
               f"## Decision threshold (safe vs spam/scam)", "",
@@ -143,6 +147,7 @@ def main():
     # --- comparison with NN / transformer
     comp = [{"model": f"Best classical: {meta['display']}", "macro_F1_all": by.set_index('slice').loc['all', 'macro_f1'],
              "macro_F1_custom": by.set_index('slice').loc['custom', 'macro_f1'] if (by.slice == 'custom').any() else np.nan}]
+    comp[0]["macro_F1_collected"] = by.set_index('slice').loc['collected', 'macro_f1'] if (by.slice == 'collected').any() else np.nan
     nn_path = C.REPORTS_DIR / "nn_comparison.csv"
     if nn_path.exists():
         r = pd.read_csv(nn_path).iloc[0]

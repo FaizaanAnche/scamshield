@@ -11,6 +11,7 @@ FIGURES_DIR = REPORTS_DIR / "figures"
 
 SEED_FILE = DATA_DIR / "hinglish_seed.csv"            # synthetic starter set (shipped)
 COLLECTED_FILE = DATA_DIR / "collected_hinglish.csv"  # YOUR real, labeled messages
+HF_CLEAN_FILE = RAW_DIR / "hf_scam_clean.csv"         # converted Hugging Face scam dataset (scripts/01b)
 
 # Verdict classes (order matters: column order of every probability array)
 CLASSES = ["safe", "spam", "scam"]

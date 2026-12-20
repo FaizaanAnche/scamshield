@@ -11,3 +11,4 @@ torch>=2.3
 transformers>=4.40
 streamlit>=1.30
 pytest>=7.0
+datasets>=2.18      # only needed for scripts/01b_import_hf_dataset.py

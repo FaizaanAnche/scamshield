@@ -76,10 +76,12 @@ def load_uci() -> pd.DataFrame:
 
 
 # ------------------------------------------------------------------ custom data
-def load_custom() -> pd.DataFrame:
-    """Synthetic seed set plus (if present) your own collected messages."""
+def load_custom(include_synthetic: bool = True, allow_empty: bool = False) -> pd.DataFrame:
+    """Synthetic seed set (optional) plus (if present) your own collected messages."""
     frames = []
-    for path, default_source in ((C.SEED_FILE, "synthetic"), (C.COLLECTED_FILE, "collected")):
+    sources = [(C.SEED_FILE, "synthetic")] if include_synthetic else []
+    sources.append((C.COLLECTED_FILE, "collected"))
+    for path, default_source in sources:
         if not path.exists():
             continue
         df = pd.read_csv(path, dtype=str, keep_default_na=False)
@@ -95,8 +97,22 @@ def load_custom() -> pd.DataFrame:
             raise ValueError(f"{path.name}: unknown labels {bad}; allowed labels are {C.CLASSES}")
         frames.append(df[COLUMNS])
     if not frames:
+        if allow_empty:
+            return pd.DataFrame(columns=COLUMNS)
         raise FileNotFoundError("No Hinglish data found. Expected data/hinglish_seed.csv and/or data/collected_hinglish.csv")
     return pd.concat(frames, ignore_index=True)
+
+
+def load_hf(channels=None) -> pd.DataFrame:
+    """Hugging Face Indian scam dataset converted by scripts/01b_import_hf_dataset.py."""
+    if not C.HF_CLEAN_FILE.exists():
+        raise FileNotFoundError(f"{C.HF_CLEAN_FILE} not found. Run scripts/01b_import_hf_dataset.py first.")
+    df = pd.read_csv(C.HF_CLEAN_FILE, dtype=str, keep_default_na=False)
+    if channels:
+        wanted = {c.lower() for c in channels}
+        df = df[df["channel"].str.lower().isin(wanted)]
+    df["source"] = "hf"
+    return df[COLUMNS]
 
 
 # ------------------------------------------------------------------ cleaning + groups
@@ -132,19 +148,33 @@ def assign_groups(texts, threshold: float = C.NEAR_DUP_THRESHOLD, chunk: int = 5
     return labels
 
 
-def build_dataset() -> pd.DataFrame:
-    df = clean(pd.concat([load_uci(), load_custom()], ignore_index=True))
+def build_dataset(use_hf: bool = False, include_synthetic: bool = True, hf_channels=None) -> pd.DataFrame:
+    frames = [load_uci(), load_custom(include_synthetic, allow_empty=use_hf)]
+    if use_hf:
+        frames.append(load_hf(hf_channels))
+    df = clean(pd.concat(frames, ignore_index=True))
     df.insert(0, "id", [f"m{i:05d}" for i in range(len(df))])
     df["group"] = assign_groups(df.text.tolist())
     return df
 
 
-def split_train_test(df: pd.DataFrame):
-    """Group-aware, stratified 80/20 split (one fold of StratifiedGroupKFold)."""
-    strat = (df.label + "|" + df.source).values
+def split_train_test(df: pd.DataFrame, holdout_sources=()):
+    """Group-aware, stratified 80/20 split (one fold of StratifiedGroupKFold).
+
+    Rows whose `source` is in `holdout_sources` (e.g. "collected" = your own real messages) go ONLY to the
+    test set, and any training message that is a near-duplicate of them is removed from train.
+    """
+    hold = df.source.isin(list(holdout_sources)).values
+    rest = df[~hold].reset_index(drop=True)
+    strat = (rest.label + "|" + rest.source).values
     sgkf = StratifiedGroupKFold(n_splits=C.N_SPLITS, shuffle=True, random_state=C.RANDOM_STATE)
-    train_idx, test_idx = list(sgkf.split(df, strat, df.group.values))[C.TEST_FOLD]
-    return df.iloc[train_idx].reset_index(drop=True), df.iloc[test_idx].reset_index(drop=True)
+    train_idx, test_idx = list(sgkf.split(rest, strat, rest.group.values))[C.TEST_FOLD]
+    train, test = rest.iloc[train_idx], rest.iloc[test_idx]
+    if hold.any():
+        held = df[hold]
+        train = train[~train.group.isin(set(held.group))]
+        test = pd.concat([test, held])
+    return train.reset_index(drop=True), test.reset_index(drop=True)
 
 
 def load_split():
@@ -158,6 +188,8 @@ def slice_masks(df: pd.DataFrame) -> dict:
     return {
         "all": np.ones(len(df), dtype=bool),
         "public_english": (df.source == "uci").values,
-        "custom": (df.source != "uci").values,
+        "hf": (df.source == "hf").values,                                   # Hugging Face scam dataset
+        "custom": df.source.isin(["synthetic", "collected"]).values,        # synthetic + your own
+        "collected": (df.source == "collected").values,                    # YOUR real messages: the honest test
         "hinglish": (df.lang == "hinglish").values,
     }
