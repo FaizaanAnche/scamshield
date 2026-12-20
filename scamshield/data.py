@@ -104,13 +104,13 @@ def load_custom(include_synthetic: bool = True, allow_empty: bool = False) -> pd
 
 
 def load_hf(channels=None) -> pd.DataFrame:
-    """Hugging Face Indian scam dataset converted by scripts/01b_import_hf_dataset.py."""
+    """Hugging Face Indian scam dataset converted by scripts/01b_import_hf_dataset.py.
+
+    Channel selection and sampling already happened in that import step, so nothing is filtered here.
+    """
     if not C.HF_CLEAN_FILE.exists():
         raise FileNotFoundError(f"{C.HF_CLEAN_FILE} not found. Run scripts/01b_import_hf_dataset.py first.")
     df = pd.read_csv(C.HF_CLEAN_FILE, dtype=str, keep_default_na=False)
-    if channels:
-        wanted = {c.lower() for c in channels}
-        df = df[df["channel"].str.lower().isin(wanted)]
     df["source"] = "hf"
     return df[COLUMNS]
 

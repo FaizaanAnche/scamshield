@@ -72,32 +72,29 @@ transformer runs one pass per word, so keep the messages short or switch it off 
 4. Judge the model on the `custom` / `hinglish` slices, not on the easy public English set.
 
 ## 4b. Using the Hugging Face scam dataset (this is the data plan we are using)
-Dataset: `chinna887/Indian_Cyber_Scam_PhoneCall_Hinglish_Dataset` (a duplicate of `ysangam/Indian_Cyber_Scam_PhoneCall_Hinglish_Dataset`,
-Apache-2.0, ~10,000 rows, labels Scam / Non-Scam, channels SMS / Call / WhatsApp / Telegram / Email). Credit the original author (ysangam) in your report.
+Dataset: `chinna887/Indian_Cyber_Scam_PhoneCall_Hinglish_Dataset` (duplicate of `ysangam/...`, Apache-2.0).
+Its real columns are `text, label (scam/safe), scam_category, caller_type, audio_duration, urgency_level, contains_blackmail, language_style`.
+It is **call-transcript style** data and is **heavily templated**: the 10,000 rows reduce to a few hundred unique messages
+(about 633 unique scam, 110 unique safe). It has no spam class.
 
-We use about 1,000 of its rows plus the UCI SMS Spam Collection, and we do NOT collect our own messages. Because there is no
-separately-collected test set, we reserve 20% of the HF rows as a held-out test set (`hf_test`) that never appears in training.
+Because it is imbalanced and templated, use ALL of its unique rows (do NOT force a balanced 1,000) and let UCI supply the
+large pool of genuine "safe" English messages. Reserve 20% of the HF rows as a held-out test set (`hf_test`).
 
 ```bash
 pip install datasets
-# 1) download, PROFILE and convert; keep SMS/WhatsApp/Telegram and sample 1,000 balanced rows
-python scripts/01b_import_hf_dataset.py --sample 1000
-# 2) merge UCI + HF, drop the synthetic set, reserve 20% of HF as the honest test set
+python scripts/01b_import_hf_dataset.py --channels          # keep all channels; keeps every unique row
 python scripts/01_prepare_data.py --use-hf --no-synthetic --hf-holdout-frac 0.2
 ```
-Read the PROFILE that step 1 prints (label balance, duplicate rate, 5 example messages per class) before training. If the
-examples look templated or machine-generated, say so in your report; the `hf_test` slice is still from the same source, so it
-is an optimistic estimate of real-world performance, not proof of it.
+The import maps `scam_category` to this project's scam types (KYC, OTP, impersonation, loan, ...), so the demo can show a
+scam type. Read the PROFILE it prints before training.
 
 Notes:
-- The HF data has only two labels (no spam class, no scam type). `spam` still comes from UCI. The scam-type model is skipped unless
-  you add `scam_type` labels, so the demo shows a verdict (safe/spam/scam) but may not show a scam type with this data plan.
-- `--sample 1000` balances per label (500 scam / 500 safe). Use a different number to taste. Default channels are SMS, WhatsApp, Telegram;
-  change with `--channels SMS WhatsApp`.
-- If the `datasets` download fails, open the dataset's "Files and versions" tab, download the CSV, and pass it with
-  `python scripts/01b_import_hf_dataset.py --csv path\to\file.csv --sample 1000`.
-- Then run steps 2-8 (benchmark, tuning, NN, transformer, clustering, evasion, evaluate) as usual. Judge the model on the
-  `hf_test` slice in `reports/final_report.md`.
+- `--channels` with nothing after it means "keep all channels". (This dataset has no channel column, so this just keeps everything.)
+- The two classes are imbalanced (far more scam than safe in the HF part); the models already use `class_weight="balanced"`, and
+  UCI's ~4,500 safe messages balance the overall mix. Judge the model on the `hf_test` slice.
+- Only two labels, no spam: `spam` comes from UCI. Scam types come from `scam_category`.
+- If the `datasets` download fails, download the CSV from the dataset's "Files and versions" tab and pass `--csv path\to\file.csv`.
+- Then run steps 2-8 as usual.
 
 ## 4c. Running the trained model on another computer (e.g. the laptop)
 1. On the PC, note the library versions: `pip show scikit-learn | findstr Version` (saved sklearn models must be loaded with the same scikit-learn version, and the same Python 3.12).

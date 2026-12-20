@@ -67,12 +67,14 @@ def main():
     print(f"Loaded {len(raw)} rows. Columns: {list(raw.columns)}")
     tcol = pick(raw.columns, ["text", "message", "content", "transcript"], args.text_col)
     lcol = pick(raw.columns, ["label", "class", "category", "target"], args.label_col)
-    ccol = next((c for c in raw.columns if c.lower() in ("source", "channel", "type", "medium")), None) if not args.channel_col else args.channel_col
-    gcol = next((c for c in raw.columns if c.lower() in ("language", "lang")), None) if not args.lang_col else args.lang_col
+    ccol = next((c for c in raw.columns if c.lower() in ("source", "channel", "medium")), None) if not args.channel_col else args.channel_col
+    gcol = next((c for c in raw.columns if c.lower() in ("language", "lang", "language_style")), None) if not args.lang_col else args.lang_col
+    scol = next((c for c in raw.columns if c.lower() in ("scam_category", "scam_type", "category", "scam_class")), None)
 
     df = pd.DataFrame({"text": raw[tcol].astype(str).str.strip(), "raw_label": raw[lcol].astype(str).str.strip()})
     df["channel"] = raw[ccol].astype(str).str.strip() if ccol else "unknown"
     df["raw_lang"] = raw[gcol].astype(str).str.strip().str.lower() if gcol else "hinglish"
+    df["raw_scamcat"] = raw[scol].astype(str).str.strip().str.lower() if scol else ""
 
     extra = dict(kv.split("=") for kv in args.label_map.split(",") if "=" in kv)
     mapping = {**{n: "scam" for n in SCAM_NAMES}, **{n: "safe" for n in SAFE_NAMES}, **{k.lower(): v for k, v in extra.items()}}
@@ -115,7 +117,29 @@ def main():
     print("\nIf the examples look machine-generated or highly templated, say so in your report and rely on YOUR collected "
           "messages as the final test set.")
 
-    df["scam_type"] = "none"      # this dataset has no scam-type labels
+    # map the dataset's scam category to this project's scam_type vocabulary (best-effort keyword match)
+    def map_scam_type(row):
+        if row["label"] != "scam":
+            return "none"
+        cat = row["raw_scamcat"]
+        for key, words in {
+            "kyc": ["kyc", "account verif", "bank verif"],
+            "otp_phishing": ["otp", "card", "cvv", "upi", "pin"],
+            "lottery": ["lottery", "prize", "lucky", "kbc", "won"],
+            "job": ["job", "task", "work from home", "part time"],
+            "loan": ["loan", "credit"],
+            "delivery": ["parcel", "courier", "delivery", "fedex", "customs"],
+            "investment": ["invest", "crypto", "trading", "stock", "bitcoin"],
+            "utility": ["electric", "bijli", "gas", "bill", "utility"],
+            "impersonation": ["police", "cbi", "arrest", "digital arrest", "cyber", "trai", "customs officer", "officer", "blackmail", "legal"],
+        }.items():
+            if any(w in cat for w in words):
+                return key
+        return "none"
+    df["scam_type"] = df.apply(map_scam_type, axis=1)
+    if scol:
+        print("\nScam category -> scam_type mapping (counts):")
+        print(df[df.label == "scam"].groupby(["raw_scamcat", "scam_type"]).size().to_string())
     df["source"] = "hf"
     out = df[["text", "label", "scam_type", "lang", "source", "channel"]]
     out.to_csv(C.HF_CLEAN_FILE, index=False)
