@@ -158,6 +158,25 @@ def build_dataset(use_hf: bool = False, include_synthetic: bool = True, hf_chann
     return df
 
 
+def carve_holdout_fraction(df, source, frac, seed=C.RANDOM_STATE):
+    """Move a fraction of GROUPS of `source` into a held-out pool (renames their source to `<source>_test`).
+
+    Used when there is no separately-collected test set: it reserves part of the HF data as an honest
+    held-out test set, keeping whole near-duplicate groups together so nothing leaks between train and test.
+    """
+    import numpy as np
+    sub = df[df.source == source]
+    if not len(sub) or frac <= 0:
+        return df
+    rng = np.random.default_rng(seed)
+    groups = sub.group.unique()
+    n_hold = max(1, int(round(len(groups) * frac)))
+    held = set(rng.choice(groups, size=min(n_hold, len(groups)), replace=False))
+    df = df.copy()
+    df.loc[(df.source == source) & df.group.isin(held), "source"] = f"{source}_test"
+    return df
+
+
 def split_train_test(df: pd.DataFrame, holdout_sources=()):
     """Group-aware, stratified 80/20 split (one fold of StratifiedGroupKFold).
 
@@ -188,8 +207,9 @@ def slice_masks(df: pd.DataFrame) -> dict:
     return {
         "all": np.ones(len(df), dtype=bool),
         "public_english": (df.source == "uci").values,
-        "hf": (df.source == "hf").values,                                   # Hugging Face scam dataset
+        "hf_train": (df.source == "hf").values,                             # HF rows used in training
+        "hf_test": (df.source == "hf_test").values,                         # held-out HF rows: the honest test
         "custom": df.source.isin(["synthetic", "collected"]).values,        # synthetic + your own
-        "collected": (df.source == "collected").values,                    # YOUR real messages: the honest test
+        "collected": (df.source == "collected").values,                     # YOUR real messages (if any)
         "hinglish": (df.lang == "hinglish").values,
     }

@@ -24,14 +24,19 @@ def main():
     ap.add_argument("--hf-channels", nargs="*", default=["SMS", "WhatsApp", "Telegram"])
     ap.add_argument("--no-synthetic", action="store_true")
     ap.add_argument("--holdout-sources", nargs="*", default=[])
+    ap.add_argument("--hf-holdout-frac", type=float, default=0.0,
+                    help="reserve this fraction of HF rows as a held-out test set (use when you have no collected data)")
     args = ap.parse_args()
     C.ensure_dirs()
     D.download_uci()
     df = D.build_dataset(use_hf=args.use_hf, include_synthetic=not args.no_synthetic, hf_channels=args.hf_channels)
+    if args.hf_holdout_frac and "hf" in set(df.source):
+        df = D.carve_holdout_fraction(df, "hf", args.hf_holdout_frac)
     n_all = len(df)
-    train, test = D.split_train_test(df, args.holdout_sources)
-    if args.holdout_sources:
-        print(f"Hold-out sources {args.holdout_sources}: {int(df.source.isin(args.holdout_sources).sum())} messages go only to the test set; "
+    holdout = list(args.holdout_sources) + (["hf_test"] if args.hf_holdout_frac else [])
+    train, test = D.split_train_test(df, holdout)
+    if holdout:
+        print(f"Hold-out sources {holdout}: {int(df.source.isin(holdout).sum())} messages go only to the test set; "
               f"{n_all - len(train) - len(test)} near-duplicate training messages were dropped.")
 
     df.to_csv(C.PROCESSED_DIR / "all.csv", index=False)
@@ -49,12 +54,14 @@ def main():
     n_col = int((df.source == "collected").sum())
     if n_col:
         print(f"\nYour collected messages in use: {n_col}  (test set contains {int((test.source == 'collected').sum())})")
+    elif args.hf_holdout_frac:
+        print(f"\nHeld-out HF test set (hf_test): {int((test.source == 'hf_test').sum())} messages. "
+              "This is your honest test set, drawn from the HF data and kept out of training.")
     else:
-        print("\nNOTE: data/collected_hinglish.csv not found/empty. There is no real, self-collected test data yet. "
-              "Results are NOT valid project results until you add some (docs/labeling_guide.md).")
-    if "hf" in set(df.source):
-        print("NOTE: the Hugging Face dataset is third-party data of unverified provenance. Report it as such and "
-              "validate the model on your own collected messages.")
+        print("\nNOTE: no held-out real test data. Use --hf-holdout-frac 0.2 (or add collected data) for an honest test set.")
+    if {"hf", "hf_test"} & set(df.source):
+        print("NOTE: the Hugging Face dataset is third-party data of unverified provenance. Report it as such; "
+              "the hf_test slice is your held-out test set from the same data.")
     if "synthetic" in set(df.source):
         print("NOTE: the synthetic starter set is in use (generated from templates). Do not quote its scores.")
     print(f"\nSaved to {C.PROCESSED_DIR}")

@@ -58,6 +58,8 @@ def main():
     ap.add_argument("--channel-col"); ap.add_argument("--lang-col")
     ap.add_argument("--label-map", default="", help='extra label names, e.g. "Fraud=scam,Legit=safe"')
     ap.add_argument("--max-chars", type=int, default=2000, help="truncate very long call transcripts")
+    ap.add_argument("--sample", type=int, default=0, help="keep at most this many rows (balanced per label); 0 = keep all")
+    ap.add_argument("--channels", nargs="*", default=["SMS", "WhatsApp", "Telegram"], help="channels to keep before sampling")
     args = ap.parse_args()
     C.ensure_dirs()
 
@@ -80,7 +82,20 @@ def main():
         raise SystemExit(f"Unknown label values {unknown}. Re-run with --label-map \"{unknown[0]}=scam\" (or =safe) for each.")
     df["lang"] = df.raw_lang.map(lambda s: "english" if "english" in s and "hing" not in s else ("hindi" if s == "hindi" else "hinglish"))
     df["text"] = df.text.str.slice(0, args.max_chars)
-    df = df[df.text.str.len() > 0]
+    df = df[df.text.str.len() > 0].drop_duplicates("text").reset_index(drop=True)
+
+    if args.channels and df.channel.nunique() > 1:
+        keep = {c.lower() for c in args.channels}
+        sel = df[df.channel.str.lower().isin(keep)]
+        if len(sel):
+            df = sel.reset_index(drop=True)
+            print(f"\nKept channels {args.channels}: {len(df)} rows remain.")
+
+    if args.sample and len(df) > args.sample:
+        per = args.sample // df.label.nunique()
+        parts = [g.sample(min(len(g), per), random_state=C.RANDOM_STATE) for _, g in df.groupby("label")]
+        df = pd.concat(parts).sample(frac=1, random_state=C.RANDOM_STATE).reset_index(drop=True)
+        print(f"\nSampled {len(df)} rows ({per} per label).")
 
     # ------------------------------------------------------------ profile (read this before training!)
     print("\n=== PROFILE ===")

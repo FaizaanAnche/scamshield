@@ -7,7 +7,7 @@ suspicious words. Phase 1 = benchmark of ML model families + a fine-tuned multil
 > templates by `scripts/00_generate_seed_dataset.py`. It exists so the whole pipeline runs today. It is much easier than
 > real messages, so **do not quote any score produced from it as a project result.** Collect real messages (see
 > `docs/labeling_guide.md`), save them as `data/collected_hinglish.csv`, and re-run the pipeline. The scripts print a
-> warning while only synthetic data is in use.
+> warning while only synthetic data is in use. If you are following the Hugging Face data plan in section 4b, you will NOT use the synthetic set at all.
 
 ## Folder layout
 ```
@@ -71,18 +71,33 @@ transformer runs one pass per word, so keep the messages short or switch it off 
 3. Re-run from step 1. Once real data is included, the "synthetic" warnings disappear from the reports.
 4. Judge the model on the `custom` / `hinglish` slices, not on the easy public English set.
 
-## 4b. Using the Hugging Face scam dataset (optional)
+## 4b. Using the Hugging Face scam dataset (this is the data plan we are using)
 Dataset: `chinna887/Indian_Cyber_Scam_PhoneCall_Hinglish_Dataset` (a duplicate of `ysangam/Indian_Cyber_Scam_PhoneCall_Hinglish_Dataset`,
-Apache-2.0, about 10,000 rows, labels Scam / Non-Scam, channels SMS / Call / WhatsApp / Telegram / Email). Credit the original author.
+Apache-2.0, ~10,000 rows, labels Scam / Non-Scam, channels SMS / Call / WhatsApp / Telegram / Email). Credit the original author (ysangam) in your report.
+
+We use about 1,000 of its rows plus the UCI SMS Spam Collection, and we do NOT collect our own messages. Because there is no
+separately-collected test set, we reserve 20% of the HF rows as a held-out test set (`hf_test`) that never appears in training.
+
 ```bash
 pip install datasets
-python scripts/01b_import_hf_dataset.py            # downloads, PROFILES the data, converts it (read the printed profile!)
-python scripts/01_prepare_data.py --use-hf --holdout-sources collected
+# 1) download, PROFILE and convert; keep SMS/WhatsApp/Telegram and sample 1,000 balanced rows
+python scripts/01b_import_hf_dataset.py --sample 1000
+# 2) merge UCI + HF, drop the synthetic set, reserve 20% of HF as the honest test set
+python scripts/01_prepare_data.py --use-hf --no-synthetic --hf-holdout-frac 0.2
 ```
-- By default only SMS, WhatsApp and Telegram rows are used (`--hf-channels SMS WhatsApp Telegram`); call transcripts are a different, longer task.
-- It has only two labels (no spam class, no scam type). `spam` still comes from UCI; the scam-type model needs the synthetic starter set or your own `scam_type` labels, so keep the synthetic set unless you add typed real data (use `--no-synthetic` to drop it).
-- `--holdout-sources collected` puts all your own messages in the test set only (and removes near-duplicates of them from training). That is the honest evaluation: judge the model on the `collected` slice of `reports/final_report.md`.
-- Then continue with steps 2-8 as usual.
+Read the PROFILE that step 1 prints (label balance, duplicate rate, 5 example messages per class) before training. If the
+examples look templated or machine-generated, say so in your report; the `hf_test` slice is still from the same source, so it
+is an optimistic estimate of real-world performance, not proof of it.
+
+Notes:
+- The HF data has only two labels (no spam class, no scam type). `spam` still comes from UCI. The scam-type model is skipped unless
+  you add `scam_type` labels, so the demo shows a verdict (safe/spam/scam) but may not show a scam type with this data plan.
+- `--sample 1000` balances per label (500 scam / 500 safe). Use a different number to taste. Default channels are SMS, WhatsApp, Telegram;
+  change with `--channels SMS WhatsApp`.
+- If the `datasets` download fails, open the dataset's "Files and versions" tab, download the CSV, and pass it with
+  `python scripts/01b_import_hf_dataset.py --csv path\to\file.csv --sample 1000`.
+- Then run steps 2-8 (benchmark, tuning, NN, transformer, clustering, evasion, evaluate) as usual. Judge the model on the
+  `hf_test` slice in `reports/final_report.md`.
 
 ## 4c. Running the trained model on another computer (e.g. the laptop)
 1. On the PC, note the library versions: `pip show scikit-learn | findstr Version` (saved sklearn models must be loaded with the same scikit-learn version, and the same Python 3.12).

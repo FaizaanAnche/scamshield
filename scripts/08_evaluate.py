@@ -99,7 +99,7 @@ def main():
 
     # --- confusion matrices
     for name, mask in D.slice_masks(test).items():
-        if name not in ("all", "hf", "custom", "collected") or mask.sum() == 0:
+        if name not in ("all", "hf_train", "hf_test", "collected") or mask.sum() == 0:
             continue
         fig, ax = plt.subplots(figsize=(4.2, 3.8))
         ConfusionMatrixDisplay.from_predictions(test.label[mask], pred[mask], labels=C.CLASSES, ax=ax, colorbar=False)
@@ -126,13 +126,16 @@ def main():
         lines += ["> **WARNING: the SYNTHETIC starter set was used in training/testing. Its scores only prove the pipeline works.**", ""]
     if meta.get("uses_hf_data"):
         lines += ["> Trained partly on the third-party Hugging Face dataset `Indian_Cyber_Scam_PhoneCall_Hinglish_Dataset` "
-                  "(Apache-2.0, original author ysangam). Its provenance is unverified, so the `hf` slice may be optimistic.", ""]
-    if not meta.get("n_collected_test"):
-        lines += ["> **No self-collected messages in the test set.** Add some (and use `--holdout-sources collected`) before quoting results.", ""]
+                  "(Apache-2.0, original author ysangam). Its provenance is unverified, so even the held-out `hf_test` slice may be optimistic.", ""]
+    if not meta.get("n_collected_test") and not meta.get("n_hf_test"):
+        lines += ["> **No held-out real test data.** Re-run step 1 with `--hf-holdout-frac 0.2` (or add collected data) before quoting results.", ""]
+    elif meta.get("n_hf_test") and not meta.get("n_collected_test"):
+        lines += [f"> Honest test set = **{meta['n_hf_test']} held-out HF messages** (`hf_test` slice), kept out of training. "
+                  "Judge the model on that slice. Note it is the same source as the training data, so it is still an optimistic estimate of real-world performance.", ""]
     lines += [f"Selected model: **{meta['display']}** (CV macro-F1 {meta['cv_macro_f1']:.3f}, calibrated={meta['calibrated']}).  ",
               f"Train n={len(train)}, test n={len(test)}.", "",
               "## Metrics per slice (3-class verdict)", "", df_to_markdown(by), "",
-              "Judge the model on the `collected` (your own real messages), `hf` and `hinglish` slices; the public English set is easy.", "",
+              "Judge the model on the `hf_test` (held-out real data) and `hinglish` slices; the public English set is easy.", "",
               "## Per-class report (all test data)", "", "```", classification_report(test.label, pred, labels=C.CLASSES, zero_division=0), "```", "",
               "## Calibration", "", "\n".join(f"- {k}: {v:.3f}" for k, v in calib.items()), "",
               f"## Decision threshold (safe vs spam/scam)", "",

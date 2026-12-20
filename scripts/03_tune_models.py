@@ -133,7 +133,8 @@ def main():
             "best_params": res.loc[0, "best_params"], "cv_macro_f1": float(res.loc[0, "best_cv_macro_f1"]),
             "test_metrics": by.to_dict(orient="records"), "n_train": len(train), "n_test": len(test),
             "uses_synthetic_data": bool((train.source == "synthetic").any()), "uses_collected_data": bool((train.source == "collected").any() or (test.source == "collected").any()),
-            "uses_hf_data": bool((train.source == "hf").any()), "n_collected_test": int((test.source == "collected").sum())}
+            "uses_hf_data": bool((train.source == "hf").any()), "n_collected_test": int((test.source == "collected").sum()),
+            "n_hf_test": int((test.source == "hf_test").sum())}
     save_json(meta, C.MODELS_DIR / "best_model.json")
 
     probs = X.get_probs(best, test.text)
